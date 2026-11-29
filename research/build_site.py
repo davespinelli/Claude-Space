@@ -164,7 +164,7 @@ html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <p><small>Updated {dt.date.today()} · rules-based, fully automated, every US trading day after the close · <a href="https://github.com/davespinelli/Claude-Space">source &amp; full history on GitHub</a></small></p>
 <div class="cta" id="storefront"><strong>Want your own trading idea backtested?</strong> Rules in plain English → transparent Python backtest with realistic costs, drawdowns, robustness checks and an honest verdict in 48h.<br>
 {"<a href='"+stripe_std+"'>Standard $99</a> · <a href='"+stripe_pro+"'>Pro $249 (walk-forward + code)</a> · " if stripe_std else ""}<a href="{gig}">or order via Fiverr →</a></div>
-<h2>Paper track record (rules v1, live since {nav.date.iloc[0].date()})</h2>
+<h2>Paper track record (RULES v2 since 2026-09-06; book live since {nav.date.iloc[0].date()})</h2>
 <div class="kpi"><div>NAV<br><strong>${nav.nav.iloc[-1]:,.0f}</strong></div><div>Return<br><strong>{nav_ret:+.2%}</strong></div><div>SPY same period<br><strong>{spy_ret:+.2%}</strong></div><div>Days<br><strong>{len(nav)}</strong></div></div>
 {spark(list(nav.nav))}
 <p><small>Every trade and rule is public: <a href="https://github.com/davespinelli/Claude-Space/blob/main/research/RULES.md">RULES.md</a> · <a href="https://github.com/davespinelli/Claude-Space/blob/main/paper/trades.csv">trades.csv</a> · <a href="https://github.com/davespinelli/Claude-Space/blob/main/research/LEADERBOARD.md">research leaderboard</a>.</small></p>

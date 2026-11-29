@@ -4,11 +4,11 @@
 |---|---|---|---|---|---|
 | Sep 2026 | $200 | $0 | **$0** | -$200 | Setup month; nothing sold (PLAN deadline 2026-09-24 missed) |
 | Oct 2026 | $200 | $0 | **$0** | -$200 | Nothing sold; no channel changed state since 2026-09-27 |
-| Nov 2026 (to 11-22) | $200 | $0 | **$0** | -$200 | Nothing sold; PLAN's 11-03 milestone (>=$200 in the month) not met for Oct; no channel changed state through 11-22 |
+| Nov 2026 (to 11-29) | $200 | $0 | **$0** | -$200 | Nothing sold; PLAN's 11-03 milestone (>=$200 in the month) not met for Oct; no channel changed state through 11-29 |
 
-**Cumulative net:** -$600 · **Paper NAV:** $95,798.09 on the row dated 2026-11-21 (the 11-20 close; -4.20% since 2026-09-03; SPY -9.85% over the same rows) — `paper/nav.csv`
+**Cumulative net:** -$600 · **Paper NAV:** $96,581.30 on the row dated 2026-11-28 (the 11-27 close; -3.42% since 2026-09-03; SPY -4.81% over the same rows) — `paper/nav.csv`
 
-## Revenue pipeline as of 2026-11-22 (unchanged from 2026-09-27) (every number verifiable from a file in this repo)
+## Revenue pipeline as of 2026-11-29 (unchanged from 2026-09-27) (every number verifiable from a file in this repo)
 | Channel | State | Evidence |
 |---|---|---|
 | Freelance bids | **377 proposals drafted, 5 submitted, 0 won; channel dropped 2026-09-23** | `products/freelance/INDEX.md`: 372 rows read `drafted`, 5 read `submitted 2026-09-07`; `products/freelance/proposals/` holds 377 files. Nothing submitted in the 76 days since 2026-09-07; the 6-hourly Freelancer scan was stopped in commit "Freelance: stop the 6-hourly Freelancer.com job scan (channel dropped)" (2026-09-23). |
