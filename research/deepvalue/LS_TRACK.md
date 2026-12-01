@@ -7,17 +7,17 @@
 
 | Book | Since-inception return | Ann. vol | Sharpe |
 |---|---|---|---|
-| Long book (IDEA) | -13.47% | 23.1% | -2.51 |
-| Short book (PASS) | -12.43% | 19.6% | -2.75 |
-| Spread (long − short, unhedged) | -1.28% | 15.6% | -0.27 |
-| Hedged book (dollar-neutral vs IWM) | -2.69% | 15.6% | -0.66 |
-| WATCH basket (excluded, long-only) | -3.95% | 20.6% | -0.72 |
+| Long book (IDEA) | -13.28% | 23.0% | -2.48 |
+| Short book (PASS) | -12.42% | 19.6% | -2.75 |
+| Spread (long − short, unhedged) | -1.08% | 15.6% | -0.22 |
+| Hedged book (dollar-neutral vs IWM) | -2.50% | 15.5% | -0.61 |
+| WATCH basket (excluded, long-only) | -3.94% | 20.6% | -0.72 |
 | IWM | -7.33% | 21.0% | -1.42 |
 | SPY | -4.60% | 20.2% | -0.88 |
 
 Hit rate: longs beating IWM since entry 20% (1/5) · PASS names underperforming IWM since entry 68% (23/34).
 
-*Over 60 trading days the hedged verdict book returned -2.69% (Sharpe -0.66); longs beat IWM 20% of the time and shorts underperformed IWM 68% of the time.*
+*Over 60 trading days the hedged verdict book returned -2.50% (Sharpe -0.61); longs beat IWM 20% of the time and shorts underperformed IWM 68% of the time.*
 
 <!--/LS_SUMMARY-->
 
@@ -30,7 +30,7 @@ Estimated trading cost, not deducted above: 8.76 units of cumulative turnover ac
 | CCSI | IDEA | 2026-09-04 | 2026-09-04 | 35.36 | 40.88 | +15.61% | -7.33% | +22.94% | open |
 | NLCP | IDEA | 2026-09-16 | 2026-09-16 | 14.76 | 13.17 | -10.75% | -3.63% | -7.12% | open |
 | NPB | IDEA | 2026-09-12 | 2026-09-14 | 16.95 | 14.56 | -14.09% | -4.72% | -9.36% | open |
-| STRA | IDEA | 2026-09-10 | 2026-09-10 | 81.03 | 50.79 | -37.32% | -4.65% | -32.67% | open |
+| STRA | IDEA | 2026-09-10 | 2026-09-10 | 80.13 | 50.79 | -36.62% | -4.65% | -31.96% | open |
 | STRT | IDEA | 2026-09-04 | 2026-09-04 | 75.84 | 61.85 | -18.45% | -7.33% | -11.12% | open |
 | ATNI | PASS | 2026-09-16 | 2026-09-16 | 29.45 | 27.16 | -7.78% | -3.63% | -4.15% | open |
 | BCAL | PASS | 2026-09-12 | 2026-09-14 | 21.91 | 21.11 | -3.65% | -4.72% | +1.08% | open |
@@ -52,9 +52,9 @@ Estimated trading cost, not deducted above: 8.76 units of cumulative turnover ac
 | MVBF | PASS | 2026-09-19 | 2026-09-21 | 30.30 | 23.27 | -23.20% | -4.19% | -19.01% | open |
 | NATH | PASS | 2026-09-11 | 2026-10-23 | 102.05 | 102.05 | +0.00% | -0.78% | +0.78% | open |
 | NEWT | PASS | 2026-09-09 | 2026-09-09 | 11.95 | 10.58 | -11.44% | -5.62% | -5.82% | open |
-| NGVC | PASS | 2026-09-09 | 2026-09-09 | 27.37 | 26.40 | -3.54% | -5.62% | +2.07% | open |
+| NGVC | PASS | 2026-09-09 | 2026-09-09 | 27.22 | 26.40 | -3.01% | -5.62% | +2.60% | open |
 | PBYI | PASS | 2026-09-10 | 2026-09-10 | 9.17 | 8.21 | -10.47% | -4.65% | -5.82% | open |
-| PROP | PASS | 2026-09-12 | 2026-09-14 | 0.42 | 0.28 | -34.94% | -4.72% | -30.22% | open |
+| PROP | PASS | 2026-09-12 | 2026-09-14 | 0.42 | 0.28 | -34.99% | -4.72% | -30.27% | open |
 | SCL | PASS | 2026-09-06 | 2026-09-08 | 62.22 | 66.78 | +7.33% | -6.91% | +14.24% | open |
 | SMTI | PASS | 2026-09-16 | 2026-09-16 | 35.10 | 32.90 | -6.27% | -3.63% | -2.63% | open |
 | SPOK | PASS | 2026-09-10 | 2026-09-10 | 10.34 | 10.62 | +2.68% | -4.65% | +7.33% | open |
@@ -69,7 +69,7 @@ Estimated trading cost, not deducted above: 8.76 units of cumulative turnover ac
 | ACIC | WATCH | 2026-09-09 | 2026-09-09 | 9.29 | 10.13 | +9.04% | -5.62% | +14.66% | open |
 | ADMA | WATCH | 2026-09-16 | 2026-09-16 | 8.90 | 13.67 | +53.60% | -3.63% | +57.23% | open |
 | AII | WATCH | 2026-09-11 | 2026-09-11 | 25.93 | 29.00 | +11.84% | -5.05% | +16.88% | open |
-| AKBA | WATCH | 2026-09-07 | 2026-09-08 | 1.03 | 0.39 | -61.82% | -6.91% | -54.91% | open |
+| AKBA | WATCH | 2026-09-07 | 2026-09-08 | 1.03 | 0.39 | -61.84% | -6.91% | -54.94% | open |
 | APEI | WATCH | 2026-09-05 | 2026-09-08 | 45.36 | 41.36 | -8.82% | -6.91% | -1.91% | open |
 | ARRY | WATCH | 2026-09-06 | 2026-09-08 | 4.70 | 4.44 | -5.53% | -6.91% | +1.38% | open |
 | AZTA | WATCH | 2026-09-09 | 2026-09-09 | 30.15 | 49.76 | +65.04% | -5.62% | +70.66% | open |
@@ -165,7 +165,7 @@ Estimated trading cost, not deducted above: 8.76 units of cumulative turnover ac
 | LOVE | WATCH | 2026-09-06 | 2026-09-08 | 16.07 | 13.60 | -15.37% | -6.91% | -8.46% | open |
 | MAGN | WATCH | 2026-09-07 | 2026-09-08 | 11.93 | 13.36 | +11.99% | -6.91% | +18.89% | open |
 | MATV | WATCH | 2026-09-06 | 2026-09-08 | 12.45 | 11.69 | -6.12% | -6.91% | +0.79% | open |
-| MATW | WATCH | 2026-09-06 | 2026-09-08 | 20.39 | 19.52 | -4.27% | -6.91% | +2.64% | open |
+| MATW | WATCH | 2026-09-06 | 2026-09-08 | 20.13 | 19.52 | -3.03% | -6.91% | +3.88% | open |
 | MBWM | WATCH | 2026-09-14 | 2026-09-14 | 61.33 | 58.97 | -3.85% | -4.72% | +0.87% | open |
 | MCB | WATCH | 2026-09-17 | 2026-09-17 | 88.56 | 93.62 | +5.71% | -4.14% | +9.86% | open |
 | MED | WATCH | 2026-09-07 | 2026-09-08 | 12.16 | 11.71 | -3.70% | -6.91% | +3.21% | open |
@@ -189,7 +189,7 @@ Estimated trading cost, not deducted above: 8.76 units of cumulative turnover ac
 | OSPN | WATCH | 2026-09-10 | 2026-09-10 | 16.39 | 24.02 | +46.51% | -4.65% | +51.17% | open |
 | PAR | WATCH | 2026-09-06 | 2026-09-08 | 18.39 | 23.99 | +30.45% | -6.91% | +37.36% | open |
 | PEBK | WATCH | 2026-09-22 | 2026-09-22 | 43.85 | 41.09 | -6.29% | -4.74% | -1.56% | open |
-| PFIS | WATCH | 2026-09-17 | 2026-09-17 | 70.81 | 69.16 | -2.33% | -4.14% | +1.81% | open |
+| PFIS | WATCH | 2026-09-17 | 2026-09-17 | 70.18 | 69.16 | -1.46% | -4.14% | +2.69% | open |
 | PHR | WATCH | 2026-09-06 | 2026-09-08 | 10.22 | 12.29 | +20.25% | -6.91% | +27.16% | open |
 | PINE | WATCH | 2026-09-17 | 2026-09-17 | 17.87 | 16.84 | -5.76% | -4.14% | -1.62% | open |
 | PKBK | WATCH | 2026-09-12 | 2026-09-14 | 34.41 | 31.26 | -9.15% | -4.72% | -4.43% | open |
