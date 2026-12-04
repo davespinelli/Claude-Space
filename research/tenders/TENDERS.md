@@ -1,13 +1,13 @@
 # Tender offers with odd-lot priority
 
-_Generated 2026-12-03 · EDGAR form indexes, last 45 days · 254 tender filings → 161 distinct offers, of which 15 are common-stock self-tenders · 6 carry odd-lot priority (2 in common stock)._
+_Generated 2026-12-04 · EDGAR form indexes, last 45 days · 254 tender filings → 160 distinct offers, of which 15 are common-stock self-tenders · 6 carry odd-lot priority (2 in common stock)._
 
 ## Live share tenders
 
 | Ticker | Company | Type | Offer price / range | Current | Premium lo/hi | 99-sh profit lo/hi | Expires | Days | Odd-lot | Flags | Filing |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| MYPS | PLAYSTUDIOS, Inc. | Fixed price | $4.30 | $5.22 | -17.6% | $-91 | 2026-12-10 | 7 | yes | market above offer | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1823878/000207709626000313/0002077096-26-000313-index.htm) |
-| SEER | Seer, Inc. | Dutch auction | $2.05–$2.35 | $1.84 | +11.4%/+27.7% | $21/$50 | 2026-12-29 | 26 | yes | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1726445/000119312526480850/0001193125-26-480850-index.htm) |
+| MYPS | PLAYSTUDIOS, Inc. | Fixed price | $4.30 | $5.22 | -17.6% | $-91 | 2026-12-10 | 6 | yes | market above offer | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1823878/000207709626000313/0002077096-26-000313-index.htm) |
+| SEER | Seer, Inc. | Dutch auction | $2.05–$2.35 | $1.84 | +11.4%/+27.7% | $21/$50 | 2026-12-29 | 25 | yes | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1726445/000119312526480850/0001193125-26-480850-index.htm) |
 
 ### Odd-lot language, quoted
 
@@ -30,12 +30,10 @@ Option/warrant exchanges, closed-end fund and BDC repurchases at net asset value
 | — | SKYBRIDGE OPPORTUNITY FUND | fund/BDC repurchase (NAV) | not found | 2026-08-26 | no | expired; final amendment (results) | [SC TO-I/A](https://www.sec.gov/Archives/edgar/data/1181848/000119312526443687/0001193125-26-443687-index.htm) |
 | — | ABS Long/Short Strategies Fund | fund/BDC repurchase (NAV) | not found | 2026-08-31 | no | expired | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1649363/000121390026113229/0001213900-26-113229-index.htm) |
 | — | Constitution Capital Access Fund, LLC | fund/BDC repurchase (NAV) | not found | 2026-08-31 | no | expired; final amendment (results) | [SC TO-I/A](https://www.sec.gov/Archives/edgar/data/1918767/000121390026117358/0001213900-26-117358-index.htm) |
-| — | Peachtree Alternative Strategies Fund | fund/BDC repurchase (NAV) | not found | 2026-08-31 | no | expired | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1682662/000158064226006978/0001580642-26-006978-index.htm) |
 | — | BBR ALO Fund, LLC | fund/BDC repurchase (NAV) | not found | 2026-09-16 | no | expired; final amendment (results) | [SC TO-I/A](https://www.sec.gov/Archives/edgar/data/1811114/000139834426020209/0001398344-26-020209-index.htm) |
 | — | Highlands REIT, Inc. | share tender | $0.2000 | 2026-09-29 | unclear | no listed ticker (non-traded?); expired | [SC TO-I/A](https://www.sec.gov/Archives/edgar/data/1661458/000110465926123427/0001104659-26-123427-index.htm) |
 | — | FT Vest Hedged Equity Income Fund: Ser | fund/BDC repurchase (NAV) | not found | 2026-10-09 | no | expired; final amendment (results) | [SC TO-I/A](https://www.sec.gov/Archives/edgar/data/2025933/000110465926128964/0001104659-26-128964-index.htm) |
 | — | FT Vest Total Return Income Fund: Seri | fund/BDC repurchase (NAV) | not found | 2026-10-09 | no | expired; final amendment (results) | [SC TO-I/A](https://www.sec.gov/Archives/edgar/data/2031546/000110465926129526/0001104659-26-129526-index.htm) |
-| — | Coatue Innovative Strategies Fund | fund/BDC repurchase (NAV) | not found | 2026-10-14 | no | expired; final amendment (results) | [SC TO-I/A](https://www.sec.gov/Archives/edgar/data/2044519/000110465926116921/0001104659-26-116921-index.htm) |
 | HERZ | Herzfeld Credit Income Fund, Inc | share tender | not found | 2026-10-15 | no | offer price not parsed; expired | [SC TO-I/A](https://www.sec.gov/Archives/edgar/data/880406/000139834426018466/0001398344-26-018466-index.htm) |
 | — | KKR Real Estate Select Trust Inc. | fund/BDC repurchase (NAV) | $22.75 | 2026-10-16 | no | expired; final amendment (results) | [SC TO-I/A](https://www.sec.gov/Archives/edgar/data/1803958/000119312526426067/0001193125-26-426067-index.htm) |
 | CLYD | BEACON TOPCO, INC. | share tender | not found | 2026-10-19 | no | offer price not parsed; expired | [SC TO-I/A](https://www.sec.gov/Archives/edgar/data/2094256/000110465926117528/0001104659-26-117528-index.htm) |
@@ -82,11 +80,11 @@ Option/warrant exchanges, closed-end fund and BDC repurchases at net asset value
 | — | Apollo S3 Private Markets Fund | fund/BDC repurchase (NAV) | not found | 2026-12-02 | no | expired; final amendment (results) | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1978024/000119312526443662/0001193125-26-443662-index.htm) |
 | — | Bain Capital Private Credit | fund/BDC repurchase (NAV) | not found | 2026-12-02 | no | expired; final amendment (results) | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1899017/000119312526443910/0001193125-26-443910-index.htm) |
 | — | Stepstone Private Credit Fund LLC | fund/BDC repurchase (NAV) | $25.81 | 2026-12-02 | no | expired | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1950803/000119312526442994/0001193125-26-442994-index.htm) |
-| — | Hamilton Lane Private Assets Fund | fund/BDC repurchase (NAV) | not found | 2026-12-03 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1803491/000121390026115356/0001213900-26-115356-index.htm) |
-| — | Hamilton Lane Private Secondary Fund | fund/BDC repurchase (NAV) | not found | 2026-12-03 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/2041398/000121390026115390/0001213900-26-115390-index.htm) |
-| — | Hamilton Lane Venture Capital & Growth | fund/BDC repurchase (NAV) | not found | 2026-12-03 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/2047692/000121390026115363/0001213900-26-115363-index.htm) |
-| — | New Mountain Private Credit Fund | fund/BDC repurchase (NAV) | not found | 2026-12-03 | no | final amendment (results) | [SC TO-I](https://www.sec.gov/Archives/edgar/data/2037804/000158064226007351/0001580642-26-007351-index.htm) |
-| — | TPG Twin Brook Capital Income Fund | fund/BDC repurchase (NAV) | not found | 2026-12-03 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1913724/000162828026070206/0001628280-26-070206-index.htm) |
+| — | Hamilton Lane Private Assets Fund | fund/BDC repurchase (NAV) | not found | 2026-12-03 | no | expired | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1803491/000121390026115356/0001213900-26-115356-index.htm) |
+| — | Hamilton Lane Private Secondary Fund | fund/BDC repurchase (NAV) | not found | 2026-12-03 | no | expired | [SC TO-I](https://www.sec.gov/Archives/edgar/data/2041398/000121390026115390/0001213900-26-115390-index.htm) |
+| — | Hamilton Lane Venture Capital & Growth | fund/BDC repurchase (NAV) | not found | 2026-12-03 | no | expired | [SC TO-I](https://www.sec.gov/Archives/edgar/data/2047692/000121390026115363/0001213900-26-115363-index.htm) |
+| — | New Mountain Private Credit Fund | fund/BDC repurchase (NAV) | not found | 2026-12-03 | no | expired; final amendment (results) | [SC TO-I](https://www.sec.gov/Archives/edgar/data/2037804/000158064226007351/0001580642-26-007351-index.htm) |
+| — | TPG Twin Brook Capital Income Fund | fund/BDC repurchase (NAV) | not found | 2026-12-03 | no | expired | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1913724/000162828026070206/0001628280-26-070206-index.htm) |
 | — | North Haven Private Income Fund A LLC | fund/BDC repurchase (NAV) | not found | 2026-12-04 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1973476/000119312526445389/0001193125-26-445389-index.htm) |
 | — | North Haven Private Income Fund LLC | fund/BDC repurchase (NAV) | not found | 2026-12-04 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1851322/000119312526445368/0001193125-26-445368-index.htm) |
 | — | FS MVP Private Markets Fund | fund/BDC repurchase (NAV) | not found | 2026-12-07 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1856156/000139834426019253/0001398344-26-019253-index.htm) |
@@ -151,8 +149,8 @@ Option/warrant exchanges, closed-end fund and BDC repurchases at net asset value
 | — | Barings Private Credit Corp | fund/BDC repurchase (NAV) | $19.90 | 2026-12-31 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1859919/000185991926000105/0001859919-26-000105-index.htm) |
 | — | Blue Owl Credit Income Corp. | fund/BDC repurchase (NAV) | not found | 2026-12-31 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1812554/000162828026075980/0001628280-26-075980-index.htm) |
 | — | Blue Owl Technology Income Corp. | fund/BDC repurchase (NAV) | not found | 2026-12-31 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1869453/000162828026075988/0001628280-26-075988-index.htm) |
-| — | Dynamic Alternatives Fund | fund/BDC repurchase (NAV) | not found | 2026-12-31 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1854919/000158064226006974/0001580642-26-006974-index.htm) |
 | — | First Trust Private Assets Fund | fund/BDC repurchase (NAV) | $18.18 | 2026-12-31 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1912938/000110465926133441/0001104659-26-133441-index.htm) |
+| — | FlowStone Opportunity Fund | fund/BDC repurchase (NAV) | not found | 2026-12-31 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1741739/000121390026126272/0001213900-26-126272-index.htm) |
 | — | Kennedy Lewis Capital Co | fund/BDC repurchase (NAV) | not found | 2026-12-31 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1911321/000114036126046162/0001140361-26-046162-index.htm) |
 | — | LGAM Private Credit LLC | fund/BDC repurchase (NAV) | not found | 2026-12-31 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1983514/000119312526483733/0001193125-26-483733-index.htm) |
 | — | Oxford Park Income Fund, Inc. | debt / preferred tender | not found | 2026-12-31 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1959353/000121390026125714/0001213900-26-125714-index.htm) |
@@ -173,6 +171,7 @@ Option/warrant exchanges, closed-end fund and BDC repurchases at net asset value
 | DDI | DoubleDown Interactive Co., Ltd. | pre-commencement (SC TO-C) | not found | not found | no | — | [SC TO-C](https://www.sec.gov/Archives/edgar/data/1799567/000119312526453863/0001193125-26-453863-index.htm) |
 | ENS | EnerSys | pre-commencement (SC TO-C) | $16.00 | not found | no | terminated/withdrawn | [SC TO-C](https://www.sec.gov/Archives/edgar/data/1289308/000119312526434446/0001193125-26-434446-index.htm) |
 | — | Evanston Multi-Alpha Fund | fund/BDC repurchase (NAV) | not found | not found | no | final amendment (results) | [SC TO-I/A](https://www.sec.gov/Archives/edgar/data/1589390/000158064226007314/0001580642-26-007314-index.htm) |
+| IIF | MORGAN STANLEY INDIA INVESTMENT FUND,  | pre-commencement (SC TO-C) | not found | not found | unclear | — | [SC TO-C](https://www.sec.gov/Archives/edgar/data/916618/000110465926134353/0001104659-26-134353-index.htm) |
 | — | Merck KGaA | pre-commencement (SC TO-C) | $0.75 | not found | no | — | [SC TO-C](https://www.sec.gov/Archives/edgar/data/1764133/000119312526463835/0001193125-26-463835-index.htm) |
 | — | PARTNERS GROUP NEXT GENERATION INFRAST | fund/BDC repurchase (NAV) | not found | not found | no | final amendment (results) | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1989393/000139834426019045/0001398344-26-019045-index.htm) |
 | — | Partners Group Lending Fund, LLC | fund/BDC repurchase (NAV) | not found | not found | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1938649/000139834426019038/0001398344-26-019038-index.htm) |
