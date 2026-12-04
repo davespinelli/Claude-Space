@@ -1,4 +1,4 @@
-# Research-verdict long/short — updated 2026-12-03
+# Research-verdict long/short — updated 2026-12-04
 
 **Portfolio rules.** Every IDEA enters the LONG book at the first close on or after its publication date; every PASS enters the SHORT book the same way. Within each book names are weighted 1/N, where N is the number of open positions in that book recomputed daily, capped at 20% per name; when N is below 5 the cap binds and the book is deliberately left partly in cash rather than levered up, so a two-name book runs 40% gross. A position stays open for 12 months or until a later note changes the verdict on that ticker (detected as a newer COVERAGE.md row for the same ticker), whichever comes first. The net exposure of the traded book (long weight minus short weight) is offset with IWM so the combined book is dollar-neutral; the raw long-minus-short spread is also reported unhedged. WATCH names are excluded from the traded book and carried as a separate long-only basket, for information only. Returns are price-only on adjusted closes with no costs deducted; an estimate at 10 bps per unit of turnover is printed separately. Cash earns 0%.
 
@@ -11,9 +11,9 @@
 | Short book (PASS) | -11.83% | 19.1% | -2.53 |
 | Spread (long − short, unhedged) | -0.91% | 15.2% | -0.17 |
 | Hedged book (dollar-neutral vs IWM) | -2.33% | 15.2% | -0.55 |
-| WATCH basket (excluded, long-only) | -4.82% | 20.2% | -0.88 |
+| WATCH basket (excluded, long-only) | -4.81% | 20.2% | -0.88 |
 | IWM | -6.28% | 20.6% | -1.16 |
-| SPY | -3.78% | 19.8% | -0.68 |
+| SPY | -3.79% | 19.8% | -0.68 |
 
 Hit rate: longs beating IWM since entry 20% (1/5) · PASS names underperforming IWM since entry 68% (23/34).
 
@@ -69,7 +69,7 @@ Estimated trading cost, not deducted above: 8.85 units of cumulative turnover ac
 | ACIC | WATCH | 2026-09-09 | 2026-09-09 | 9.29 | 10.25 | +10.33% | -4.54% | +14.88% | open |
 | ADMA | WATCH | 2026-09-16 | 2026-09-16 | 8.90 | 13.14 | +47.64% | -2.54% | +50.18% | open |
 | AII | WATCH | 2026-09-11 | 2026-09-11 | 25.93 | 29.72 | +14.62% | -3.97% | +18.58% | open |
-| AKBA | WATCH | 2026-09-07 | 2026-09-08 | 1.03 | 0.39 | -62.48% | -5.85% | -56.63% | open |
+| AKBA | WATCH | 2026-09-07 | 2026-09-08 | 1.03 | 0.39 | -62.43% | -5.85% | -56.58% | open |
 | APEI | WATCH | 2026-09-05 | 2026-09-08 | 45.36 | 42.98 | -5.25% | -5.85% | +0.60% | open |
 | ARRY | WATCH | 2026-09-06 | 2026-09-08 | 4.70 | 4.32 | -8.09% | -5.85% | -2.24% | open |
 | AZTA | WATCH | 2026-09-09 | 2026-09-09 | 30.15 | 49.32 | +63.58% | -4.54% | +68.13% | open |
@@ -97,7 +97,7 @@ Estimated trading cost, not deducted above: 8.85 units of cumulative turnover ac
 | COLL | WATCH | 2026-09-04 | 2026-09-04 | 23.53 | 24.19 | +2.80% | -6.28% | +9.08% | open |
 | COUR | WATCH | 2026-09-05 | 2026-09-08 | 5.57 | 3.98 | -28.55% | -5.85% | -22.70% | open |
 | CPRI | WATCH | 2026-09-05 | 2026-09-08 | 13.10 | 18.01 | +37.48% | -5.85% | +43.33% | open |
-| CRI | WATCH | 2026-09-10 | 2026-09-10 | 30.19 | 36.28 | +20.17% | -3.57% | +23.74% | open |
+| CRI | WATCH | 2026-09-10 | 2026-09-10 | 29.98 | 36.28 | +21.00% | -3.57% | +24.57% | open |
 | CRMD | WATCH | 2026-09-04 | 2026-09-04 | 8.43 | 5.52 | -34.52% | -6.28% | -28.24% | open |
 | CRNC | WATCH | 2026-09-07 | 2026-09-08 | 8.26 | 8.00 | -3.15% | -5.85% | +2.70% | open |
 | CRON | WATCH | 2026-09-05 | 2026-09-08 | 3.18 | 3.19 | +0.16% | -5.85% | +6.01% | open |
@@ -188,7 +188,7 @@ Estimated trading cost, not deducted above: 8.85 units of cumulative turnover ac
 | ORRF | WATCH | 2026-09-10 | 2026-09-10 | 42.19 | 39.95 | -5.31% | -3.57% | -1.74% | open |
 | OSPN | WATCH | 2026-09-10 | 2026-09-10 | 16.39 | 24.65 | +50.36% | -3.57% | +53.92% | open |
 | PAR | WATCH | 2026-09-06 | 2026-09-08 | 18.39 | 24.40 | +32.68% | -5.85% | +38.53% | open |
-| PEBK | WATCH | 2026-09-22 | 2026-09-22 | 43.85 | 38.64 | -11.88% | -3.66% | -8.23% | open |
+| PEBK | WATCH | 2026-09-22 | 2026-09-22 | 43.62 | 38.64 | -11.41% | -3.66% | -7.76% | open |
 | PFIS | WATCH | 2026-09-17 | 2026-09-17 | 70.18 | 66.51 | -5.23% | -3.06% | -2.18% | open |
 | PHR | WATCH | 2026-09-06 | 2026-09-08 | 10.22 | 10.31 | +0.88% | -5.85% | +6.73% | open |
 | PINE | WATCH | 2026-09-17 | 2026-09-17 | 17.87 | 16.63 | -6.94% | -3.06% | -3.88% | open |
