@@ -161,3 +161,19 @@ Written by the weekly tracker email so patterns accumulate. vs S&P = return sinc
 | 10 | TREE | Watch 3 | +53.3% | 78 | Q3 results on Nov 3 showed revenue up 12%, a tenth straight double-digit quarter, led by Insurance up 15% [8-K 2.02] |
 
 **Pattern:** Call and conviction still do not separate winners from losers: the top 10 are 9 Watch and 1 Passed, mostly conviction 3, while the bottom 10 hold 5 Watch, 4 Passed and the desk's Pick STRA. Winners are notes on improving or recurring businesses the desk found mispriced, while laggards are mostly levered, shrinking or troubled businesses (VRRM, SSTK, AKBA, TROX, VATE, BW). New entrants TGLS and RPD rose sharply this week with no new filing and on results that missed the note's own tests, so not every gain has a reason in our files, and nine of the bottom 10 also had filings and fell. This matches earlier weeks, and seven of last week's top 10 remain, so the winners keep persisting.
+
+## 2026-12-06 (prices 2026-12-05)
+| # | Ticker | Call | vs S&P | Days | Why |
+|---|---|---|---|---|---|
+| 1 | TLS | Passed 3 | +113.0% | 88 | Q3 results on Nov 9 showed record profit, revenue up 7.3% and guidance raised; nothing new explains this week's 16% rise [8-K 2.02] |
+| 2 | RPD | Watch 3 | +73.9% | 88 | Q3 on Nov 4 showed ARR still slipping to $819.7M, short of the note's test; nothing in our files explains the further rise [8-K 2.02] |
+| 3 | IBEX | Watch 3 | +71.0% | 86 | Q1 results on Nov 5 showed record revenue up 16% to $175.2M, EPS up 20% and guidance raised [8-K 2.02] |
+| 4 | BRBR | Watch 2 | +66.5% | 91 | FY2027 guide on Nov 18 of $310-350M adjusted EBITDA clears the note's $300M test [8-K 2.02, note] |
+| 5 | AZTA | Watch 2 | +64.8% | 86 | FY2026 results on Nov 10 guided FY2027 adjusted EBITDA margin up 2-2.5 points; annual report followed Nov 19 [8-K 2.02, 10-K] |
+| 6 | OSPN | Watch 3 | +62.6% | 85 | Q3 results on Oct 29 showed revenue up 12% to $63.9M and full-year revenue and ARR guidance raised [10-Q, 8-K exhibits] |
+| 7 | TGLS | Watch 3 | +57.9% | 79 | Q3 revenue rose 19% to a record $310.6M but gross margin fell to 34.1%; nothing in our files explains the size of the move [10-Q] |
+| 8 | ADMA | Watch 3 | +53.8% | 79 | No new filing; the move matches the note's thesis that ASCENIV grew 23.5% and lifted gross margin to 69.4% [note] |
+| 9 | OPRT | Watch 3 | +53.2% | 84 | Q3 showed revenue growing again and outlook raised; Nov 19 securitization priced at 6.42%, fitting the note's funding-cost thesis [8-K 2.02, 8-K 2.03] |
+| 10 | HLF | Watch 3 | +51.6% | 86 | Q3 on Nov 2: sales up 6.0%, adjusted EBITDA margin up 0.7 points, both beat guidance; full-year sales guidance raised [8-K 2.02] |
+
+**Pattern:** Call and conviction still do not separate winners from losers: the top 10 are 9 Watch and 1 Passed, mostly conviction 3, while the bottom 10 hold 5 Watch, 4 Passed and the desk's Pick STRA. Winners are notes on improving or recurring businesses the desk found mispriced, while laggards are mostly levered, shrinking or troubled businesses (VRRM, SSTK, AKBA, TROX, VATE, LE). New entrants HLF and OPRT rose on Q3 beats with raised guidance, but TLS and RPD rose again this week with no new filing, and most of the bottom 10 also had filings and fell. This matches earlier weeks, and eight of last week's top 10 remain, so the winners keep persisting.
