@@ -1,13 +1,13 @@
 # Tender offers with odd-lot priority
 
-_Generated 2026-12-16 · EDGAR form indexes, last 45 days · 213 tender filings → 143 distinct offers, of which 12 are common-stock self-tenders · 7 carry odd-lot priority (3 in common stock)._
+_Generated 2026-12-17 · EDGAR form indexes, last 45 days · 213 tender filings → 143 distinct offers, of which 12 are common-stock self-tenders · 7 carry odd-lot priority (3 in common stock)._
 
 ## Live share tenders
 
 | Ticker | Company | Type | Offer price / range | Current | Premium lo/hi | 99-sh profit lo/hi | Expires | Days | Odd-lot | Flags | Filing |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| BARK | Bark, Inc. | Fixed price | $9.50 | $9.50 | +0.0% | $0 | 2027-02-18 | 64 | yes | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1819574/000114036126047914/0001140361-26-047914-index.htm) |
-| SEER | Seer, Inc. | Dutch auction | $2.05–$2.35 | $1.84 | +11.4%/+27.7% | $21/$50 | 2027-02-25 | 71 | yes | expiration extended by amendment | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1726445/000119312526480850/0001193125-26-480850-index.htm) |
+| BARK | Bark, Inc. | Fixed price | $9.50 | $9.57 | -0.7% | $-7 | 2027-02-18 | 63 | yes | market above offer | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1819574/000114036126047914/0001140361-26-047914-index.htm) |
+| SEER | Seer, Inc. | Dutch auction | $2.05–$2.35 | $1.92 | +6.8%/+22.4% | $13/$43 | 2027-02-25 | 70 | yes | expiration extended by amendment | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1726445/000119312526480850/0001193125-26-480850-index.htm) |
 
 ### Odd-lot language, quoted
 
@@ -90,10 +90,10 @@ Option/warrant exchanges, closed-end fund and BDC repurchases at net asset value
 | BTCS | BTCS Inc. | debt / preferred tender | $0.0400–$0.1500 | 2026-12-15 | no | expired | [SC TO-I/A](https://www.sec.gov/Archives/edgar/data/1436229/000149315226054780/0001493152-26-054780-index.htm) |
 | — | NexPoint Capital, Inc. | fund/BDC repurchase (NAV) | $3.79 | 2026-12-15 | no | expired | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1588272/000119312526463684/0001193125-26-463684-index.htm) |
 | RWT | REDWOOD TRUST INC | debt / preferred tender | $25.00 | 2026-12-15 | unclear | expired | [SC TO-I](https://www.sec.gov/Archives/edgar/data/930236/000110465926128773/0001104659-26-128773-index.htm) |
-| — | CAIS Sports, Media & Entertainment Fun | fund/BDC repurchase (NAV) | not found | 2026-12-16 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/2090145/000158064226007735/0001580642-26-007735-index.htm) |
-| — | Hartford Schroders Private Opportuniti | fund/BDC repurchase (NAV) | not found | 2026-12-16 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1903070/000139834426020285/0001398344-26-020285-index.htm) |
-| — | JPMorgan Private Markets Fund | fund/BDC repurchase (NAV) | not found | 2026-12-16 | no | final amendment (results) | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1940499/000119312526464971/0001193125-26-464971-index.htm) |
-| — | North Haven Private Assets Fund | fund/BDC repurchase (NAV) | not found | 2026-12-16 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/2029010/000110465926126592/0001104659-26-126592-index.htm) |
+| — | CAIS Sports, Media & Entertainment Fun | fund/BDC repurchase (NAV) | not found | 2026-12-16 | no | expired | [SC TO-I](https://www.sec.gov/Archives/edgar/data/2090145/000158064226007735/0001580642-26-007735-index.htm) |
+| — | Hartford Schroders Private Opportuniti | fund/BDC repurchase (NAV) | not found | 2026-12-16 | no | expired | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1903070/000139834426020285/0001398344-26-020285-index.htm) |
+| — | JPMorgan Private Markets Fund | fund/BDC repurchase (NAV) | not found | 2026-12-16 | no | expired; final amendment (results) | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1940499/000119312526464971/0001193125-26-464971-index.htm) |
+| — | North Haven Private Assets Fund | fund/BDC repurchase (NAV) | not found | 2026-12-16 | no | expired | [SC TO-I](https://www.sec.gov/Archives/edgar/data/2029010/000110465926126592/0001104659-26-126592-index.htm) |
 | — | HarbourVest Private Investments Fund | fund/BDC repurchase (NAV) | not found | 2026-12-17 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/2020407/000119312526464868/0001193125-26-464868-index.htm) |
 | KDK | Kodiak AI, Inc. | option exchange | $5.44 | 2026-12-17 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1853138/000162828026074974/0001628280-26-074974-index.htm) |
 | — | Stone Point Credit Income Fund | fund/BDC repurchase (NAV) | not found | 2026-12-17 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/2031283/000110465926128921/0001104659-26-128921-index.htm) |
