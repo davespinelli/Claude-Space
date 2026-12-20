@@ -10541,3 +10541,8 @@ first-order immune; `L_CAGR` is an ABSOLUTE bar and is the most contaminated rea
 - **Operational:** no price lag this week; the Fri 11-20 rebalance ran (13 exits + AMD buy in the ledger; 15 Alpaca
   orders). Alpaca now holds 1 share each of five OUT names the ledger sold in full (EFA, ITB, IWM, TSLA, XLB), 1 extra
   AAPL, 1 fewer AMD (no Alpaca AMD buy on 11-21) and 1 fewer XLV. EEM residual from last week is cleared.
+
+## 2026-12-20 — Sunday review (no rules change)
+- RULES v2 unchanged; idea 2435 candidate re-verified 11/12 gates, fails 4a on B136 (OOS MaxDD -16.64% vs live -12.24%).
+- Bug fix (not a rules change): `products/bot/bot.py` clause-5 exits now sell the full Alpaca share count (float floor of mv/price left 1 share of XLE/XLB/UNG on 12-19, TSLA/USO on 12-12).
+- Bug fix: `research/deepvalue/fetch_all.py` always polls published IDEA tickers (NLCP had dropped out of the screen universe and was unpolled since 10-29).

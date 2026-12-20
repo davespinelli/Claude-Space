@@ -81,12 +81,13 @@ def main():
     is_reb = a.force_rebalance or band_state(RULES["band"])[2].weekday() == 4   # clause 5: the close's date, not the wall clock
     if not have_keys:
         print("No Alpaca keys in .env — offline dry run with $100k notional and no positions.")
-        nav, held, prices = 100_000.0, {}, df.close.to_dict()
+        nav, held, held_qty, prices = 100_000.0, {}, {}, df.close.to_dict()
     else:
         from alpaca.trading.client import TradingClient
         tc = TradingClient(key, sec, paper=True, url_override=PAPER_URL)
         acct = tc.get_account(); nav = float(acct.equity)
         held = {p.symbol: float(p.market_value) for p in tc.get_all_positions()}
+        held_qty = {p.symbol: float(p.qty) for p in tc.get_all_positions()}
         prices = {p.symbol: float(p.current_price) for p in tc.get_all_positions()}; prices.update({s: c for s, c in df.close.items() if s not in prices})
         print(f"Paper account: equity ${nav:,.2f}, cash ${float(acct.cash):,.2f}, {len(held)} positions; rebalance day={is_reb}")
     in_names, n_univ, asof, d200 = band_state(RULES["band"])
@@ -101,6 +102,7 @@ def main():
         cur = held.get(sym, 0.0); delta = dollars - cur
         if dollars > 0 and abs(delta) < RULES["min_trade"] * unit_dollars(nav): continue   # drift band
         qty = int(abs(delta) // prices[sym])
+        if dollars == 0 and sym in held_qty: qty = int(round(abs(held_qty[sym])))   # clause 5 exit: sell every share (float floor of mv/price left 1 share behind)
         if qty == 0: continue
         orders.append(dict(date=today, symbol=sym, side="buy" if delta > 0 else "sell", qty=qty, ref_price=round(prices[sym], 2),
                            reason=f"RULES {RULES['version']}: {'rebalance' if dollars > 0 else 'exit'} "

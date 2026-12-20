@@ -226,6 +226,20 @@ def filings_are_present(ticker: str, rec: dict) -> bool:
 # --------------------------------------------------------------------------
 # submissions polling (the cheap half of --incremental)
 # --------------------------------------------------------------------------
+def published_ideas() -> list[str]:
+    """Tickers in TRACK.md's '## IDEA' table (the desk's published picks)."""
+    track = Path(__file__).resolve().parent / "TRACK.md"
+    if not track.exists():
+        return []
+    out, on = [], False
+    for line in track.read_text().splitlines():
+        if line.startswith("## "):
+            on = line.startswith("## IDEA")
+        elif on and line.startswith("| 20"):
+            out.append(line.split("|")[2].strip().upper())
+    return out
+
+
 def latest_forms(sub: dict) -> dict:
     """Newest filingDate/accession per watched form family. `recent` is newest-first."""
     r = (sub.get("filings") or {}).get("recent") or {}
@@ -476,6 +490,12 @@ def main(argv=None) -> int:
     if args.limit:
         df = df.head(args.limit)
     universe = [(int(r.rank), str(r.ticker).upper()) for r in df.itertuples()]
+    # Published IDEAs must keep being polled for kill-criterion checks even after they
+    # drop out of the screen (NLCP went unpolled from 10-29 for this reason).
+    have = {tk for _, tk in universe}
+    for tk in published_ideas():
+        if tk not in have:
+            universe.append((10_000 + len(universe), tk)); have.add(tk)
     rank_of = {tk: rk for rk, tk in universe}
     log(f"mode: {mode_name.upper()}  |  universe: {len(universe)} tickers from {upath}")
 
