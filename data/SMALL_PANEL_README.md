@@ -1,14 +1,14 @@
 # Small-cap price panel — survivorship warning
 
-Built 2026-12-18 by `research/cache_small.py`.
+Built 2026-12-25 by `research/cache_small.py`.
 
 Files: `prices_small.csv` (adjusted closes, 4dp), `volume_small.csv` (share volume),
 `small_meta.csv` (ticker, first_date, last_date, n_rows, max_1d_move, n_steps).
 
-Panel: 770 tickers x 4266 trading days,
-2010-01-04 to 2026-12-17.
-Source universe: `research/deepvalue/universe_under2b.csv` (772 tickers);
-2 dropped for <250 rows of history, 0 returned no data.
+Panel: 755 tickers x 4271 trading days,
+2010-01-04 to 2026-12-24.
+Source universe: `research/deepvalue/universe_under2b.csv` (758 tickers);
+3 dropped for <250 rows of history, 0 returned no data.
 
 ## SURVIVORSHIP BIAS — read before using any backtest on this panel
 
