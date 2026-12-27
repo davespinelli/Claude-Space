@@ -10546,3 +10546,7 @@ first-order immune; `L_CAGR` is an ABSOLUTE bar and is the most contaminated rea
 - RULES v2 unchanged; idea 2435 candidate re-verified 11/12 gates, fails 4a on B136 (OOS MaxDD -16.64% vs live -12.24%).
 - Bug fix (not a rules change): `products/bot/bot.py` clause-5 exits now sell the full Alpaca share count (float floor of mv/price left 1 share of XLE/XLB/UNG on 12-19, TSLA/USO on 12-12).
 - Bug fix: `research/deepvalue/fetch_all.py` always polls published IDEA tickers (NLCP had dropped out of the screen universe and was unpolled since 10-29).
+
+## 2026-12-27 — Sunday review (no rules change)
+- RULES v2 unchanged; idea 2435 re-run: 11/12 gates (G10 miss 9.53e-3), Candidate A (CAP2+NOEQETF, 10 bps, g=0.75) U56 H1/H2 1.62/1.50, OOS 1.56, MaxDD -8.08% passes 4a; B136 OOS MaxDD -16.64% fails 4a. Not adopted.
+- Bug fix (not a rules change; brings code into line with clause 5 "last trading day of each week" and the backtester's W-period mask): `products/bot/bot.py` and `paper/apply_rules.py` rebalanced only when the close's date was a Friday, so the holiday week of 12-25 (last session Thu 12-24) skipped its rebalance (missed buys per `apply_rules.py --dry-run --force-rebalance`: XLE 20, XLC 10, USO 9, MSFT 2), and 2027-01-01 would have skipped again. New `is_last_session_of_week()` (NYSE holidays by rule) plus `rebalance_due()`, which also requires the run's US/Eastern date to equal the close's date, so a cron run on the holiday itself cannot rebalance twice or duplicate queued Alpaca orders. Next rebalance: close of Thu 2026-12-31.

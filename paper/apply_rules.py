@@ -5,13 +5,13 @@ import sys, json, argparse, datetime as dt, subprocess
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "products" / "bot")); sys.path.insert(0, str(ROOT / "paper"))
-from bot import latest_scan, targets, band_state, unit_dollars, RULES, _norm
+from bot import latest_scan, targets, band_state, unit_dollars, RULES, _norm, rebalance_due
 import ledger
 
 ap = argparse.ArgumentParser(); ap.add_argument("--dry-run", action="store_true"); ap.add_argument("--force-rebalance", action="store_true"); a = ap.parse_args()
 p = ledger.load(); df = latest_scan(); df.index = df.index.str.replace(".", "-")   # back to yfinance symbols
 in_names, n_univ, asof, d200 = band_state(RULES["band"])
-is_reb = a.force_rebalance or asof.weekday() == 4   # clause 5 keys on the close being traded, not the wall clock (the job can run after 00:00 UTC)
+is_reb = a.force_rebalance or rebalance_due(asof)   # clause 5 (last session of the week) keys on the close being traded, not the wall clock (the job can run after 00:00 UTC)
 prices = df.close.to_dict()
 held = {t: q * prices[t] for t, q in p["positions"].items() if t in prices}
 nav = p["cash"] + sum(held.values())

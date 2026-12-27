@@ -57,6 +57,36 @@ def band_state(band: float = 0.03):
     d200 = {_norm(c): (last[c] / ma_last[c] - 1) for c in px.columns if pd.notna(ma_last[c])}
     return {_norm(c) for c in px.columns if st[c]}, int(last.notna().sum()), px.index[-1].date(), d200
 
+def _nyse_holidays(year: int) -> set:
+    """NYSE full-day closures for `year`, by rule (used only to find the week's last session)."""
+    from pandas.tseries.holiday import (AbstractHolidayCalendar, Holiday, GoodFriday, USMartinLutherKingJr,
+        USPresidentsDay, USMemorialDay, USLaborDay, USThanksgivingDay, nearest_workday)
+    def obs_no_sat_shift(d):        # NYSE: a Saturday holiday is not moved to Friday; Sunday -> Monday
+        return d + pd.Timedelta(days=1) if d.weekday() == 6 else d
+    class NYSE(AbstractHolidayCalendar):
+        rules = [Holiday("NewYear", month=1, day=1, observance=obs_no_sat_shift), USMartinLutherKingJr, USPresidentsDay,
+                 GoodFriday, USMemorialDay, Holiday("Juneteenth", month=6, day=19, start_date="2022-01-01", observance=nearest_workday),
+                 Holiday("July4", month=7, day=4, observance=nearest_workday), USLaborDay, USThanksgivingDay,
+                 Holiday("Christmas", month=12, day=25, observance=nearest_workday)]
+    return {d.date() for d in NYSE().holidays(f"{year}-01-01", f"{year}-12-31")}
+
+def is_last_session_of_week(d: dt.date) -> bool:
+    """RULES clause 5: True if no NYSE session remains after `d` in the same Mon-Fri week (matches
+    the backtester's 'last trading day of each W period'). Friday, or Thursday before a Friday holiday."""
+    hol = _nyse_holidays(d.year) | _nyse_holidays(d.year + 1)
+    nxt = d + dt.timedelta(days=1)
+    while nxt.weekday() < 5:
+        if nxt not in hol: return False
+        nxt += dt.timedelta(days=1)
+    return True
+
+def rebalance_due(asof: dt.date) -> bool:
+    """Clause 5 trigger: the close being traded is the week's last session AND this run happens on that
+    session's own US/Eastern date. The second test stops a run on the holiday itself (same close) from
+    rebalancing twice and re-sending Alpaca orders that are still queued from the night before."""
+    from zoneinfo import ZoneInfo
+    return is_last_session_of_week(asof) and dt.datetime.now(ZoneInfo("America/New_York")).date() == asof
+
 def unit_dollars(nav: float) -> float:
     """RULES v2 clause 4: one full position = gross/N of NAV."""
     return RULES["gross"] / band_state(RULES["band"])[1] * nav
@@ -78,7 +108,7 @@ def main():
     key, sec = os.getenv("ALPACA_API_KEY", ""), os.getenv("ALPACA_SECRET_KEY", "")
     have_keys = key and sec and "PASTE" not in key
     df = latest_scan(); today = dt.date.today()
-    is_reb = a.force_rebalance or band_state(RULES["band"])[2].weekday() == 4   # clause 5: the close's date, not the wall clock
+    is_reb = a.force_rebalance or rebalance_due(band_state(RULES["band"])[2])   # clause 5: last session of the week, keyed on the close's date (not the wall clock); was weekday()==4, which skipped holiday-Friday weeks
     if not have_keys:
         print("No Alpaca keys in .env — offline dry run with $100k notional and no positions.")
         nav, held, held_qty, prices = 100_000.0, {}, {}, df.close.to_dict()
