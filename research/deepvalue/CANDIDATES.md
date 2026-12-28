@@ -13,12 +13,12 @@ Free data only: SEC XBRL `frames` API for fundamentals (one request per concept 
 | 5 | operating income > -25% of revenue (not deeply loss-making) | 1,852 |
 | 6 | shares outstanding < 5B (drops mega-caps / odd units) | 1,844 |
 | 7 | operating cash flow reported (FCF computable) | 1,809 |
-| 8 | priced by yfinance (>=130 trading days) | 1,755 |
-| 9 | market cap $100M - $5B | 880 |
-| 10 | 20d avg dollar volume > $1M | 798 |
-| 11 | exclude SIC 6000-6799 (banks/insurers/REITs/holdcos): -78 | 720 |
-| 12 | exclude drug/biotech SIC with revenue < $60M: -5 | 715 |
-| 13 | scored universe | 715 |
+| 8 | priced by yfinance (>=130 trading days) | 1,756 |
+| 9 | market cap $100M - $5B | 884 |
+| 10 | 20d avg dollar volume > $1M | 800 |
+| 11 | exclude SIC 6000-6799 (banks/insurers/REITs/holdcos): -78 | 722 |
+| 12 | exclude drug/biotech SIC with revenue < $60M: -5 | 717 |
+| 13 | scored universe | 717 |
 
 ## Score formula
 
@@ -47,89 +47,89 @@ mktcap    = last close x dei:EntityCommonStockSharesOutstanding
 
 | # | Ticker | Name | Mkt cap | EV/EBIT | FCF yld | ROIC | Rev gr | NetDebt/EBIT | Share chg | 12-1 mom | ADV $ | Score |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | LRN | Stride, Inc. | $3.42B | 8.6 | 12.6% | 22.0% | 17.9% | -0.9 | -4.7% | 18.8% | $65M | 0.880 |
-| 2 | TOYO | TOYO Co., Ltd | $146M | 1.5 | 28.2% | 89.0% | 141.5% | -1.0 | -19.0% | -42.5% | $2M | 0.877 |
-| 3 | BBWI | Bath & Body Works, Inc. | $2.73B | 4.7 | 31.7% | 58.7% | -0.2% | 2.3 | -4.7% | 5.6% | $123M | 0.858 |
-| 4 | MDXG | MIMEDX GROUP, INC. | $491M | 5.8 | 15.1% | 52.6% | 20.0% | -1.9 | -1.5% | -55.4% | $6M | 0.855 |
-| 5 | BRBR | BELLRING BRANDS, INC. | $2.06B | 8.8 | 12.4% | 45.7% | 16.1% | 3.0 | -7.7% | -49.5% | $59M | 0.852 |
-| 6 | NUTX | Nutex Health Inc. | $1.06B | 3.2 | 23.1% | 98.9% | 82.4% | -0.6 | 15.1% | 0.5% | $18M | 0.837 |
-| 7 | SFM | Sprouts Farmers Market, Inc. | $4.62B | 6.4 | 10.1% | 42.5% | 14.1% | -0.3 | -4.6% | -33.7% | $102M | 0.837 |
-| 8 | YELP | YELP INC | $990M | 5.4 | 32.7% | 22.4% | 3.7% | 0.0 | -14.0% | -37.8% | $20M | 0.837 |
-| 9 | ESEA | EUROSEAS LTD. | $446M | 3.2 | 31.7% | 21.5% | 7.0% | 0.2 | 0.1% | 15.5% | $1M | 0.834 |
-| 10 | PRDO | PERDOCEO EDUCATION Corp | $1.74B | 8.0 | 13.0% | 17.8% | 24.2% | -0.8 | -3.7% | -3.7% | $16M | 0.833 |
-| 11 | ZD | ZIFF DAVIS, INC. | $1.67B | 4.3 | 17.2% | 10.7% | 3.5% | -4.8 | -16.4% | 45.6% | $27M | 0.833 |
-| 12 | CRMD | CorMedix Inc. | $465M | 1.4 | 37.2% | 58.1% | 617.0% | -1.7 | 4.4% | -52.4% | $8M | 0.818 |
-| 13 | GPOR | GULFPORT ENERGY CORP | $2.68B | 6.0 | 30.0% | 17.3% | 48.5% | 1.5 | 0.7% | -26.9% | $41M | 0.811 |
-| 14 | DAC | Danaos Corp | $2.75B | 5.2 | 23.4% | 10.9% | 2.8% | -0.3 | -3.8% | 55.4% | $17M | 0.803 |
-| 15 | DXC | DXC Technology Co | $2.29B | 3.4 | 45.2% | 18.7% | -1.8% | 1.1 | -10.7% | -4.8% | $37M | 0.802 |
-| 16 | SIG | SIGNET JEWELERS LTD | $3.80B | 8.3 | 13.8% | 23.7% | 1.6% | -1.3 | -4.4% | 23.5% | $120M | 0.800 |
-| 17 | UPWK | UPWORK, INC | $881M | 5.9 | 27.5% | 20.6% | 2.4% | -0.9 | -5.8% | -58.5% | $23M | 0.798 |
-| 18 | KTB | Kontoor Brands, Inc. | $3.85B | 14.6 | 11.3% | 15.8% | 20.9% | 3.2 | -1.7% | 35.7% | $61M | 0.797 |
-| 19 | CCSI | Consensus Cloud Solutions, Inc. | $654M | 7.3 | 16.2% | 24.2% | -0.2% | 3.0 | -3.4% | 79.6% | $7M | 0.797 |
-| 20 | JILL | J.Jill, Inc. | $174M | 3.3 | 14.5% | 29.8% | -2.3% | -0.1 | -2.2% | 45.8% | $5M | 0.797 |
-| 21 | GPI | GROUP 1 AUTOMOTIVE INC | $3.12B | 8.2 | 13.6% | 9.9% | 13.2% | 3.9 | -7.9% | -37.0% | $45M | 0.791 |
-| 22 | RIGL | RIGEL PHARMACEUTICALS INC | $714M | 5.6 | 10.6% | 24.2% | 64.1% | -0.1 | 4.1% | 1.8% | $12M | 0.787 |
-| 23 | CVSA | Covista Inc. | $3.92B | 12.2 | 7.3% | 15.9% | 12.9% | 0.7 | -5.3% | 9.2% | $31M | 0.787 |
-| 24 | KFY | KORN FERRY | $3.50B | 8.3 | 9.3% | 18.6% | 6.4% | -1.1 | -2.0% | 14.8% | $49M | 0.780 |
-| 25 | SON | SONOCO PRODUCTS CO | $4.45B | 7.6 | 7.8% | 11.7% | 41.7% | 3.3 | 0.2% | 14.8% | $45M | 0.779 |
-| 26 | COLL | COLLEGIUM PHARMACEUTICAL, INC | $857M | 5.4 | 38.2% | 33.7% | 23.6% | 0.6 | 3.3% | -48.7% | $22M | 0.779 |
-| 27 | LPG | DORIAN LPG LTD. | $2.14B | 10.2 | 9.8% | 13.4% | 36.3% | 0.0 | 0.3% | 110.1% | $28M | 0.778 |
-| 28 | GSL | Global Ship Lease, Inc. | $1.51B | 4.1 | 34.5% | 16.6% | 7.8% | 0.6 | 1.3% | 24.1% | $8M | 0.777 |
-| 29 | NVGS | Navigator Holdings Ltd. | $1.31B | 6.5 | 8.9% | 12.9% | 3.6% | -1.4 | -6.0% | 17.5% | $8M | 0.777 |
-| 30 | SBH | Sally Beauty Holdings, Inc. | $1.60B | 6.8 | 10.8% | 17.1% | -0.4% | 2.0 | -5.4% | 20.6% | $23M | 0.776 |
-| 31 | M | Macy's, Inc. | $4.74B | 5.7 | 22.3% | 13.4% | -1.7% | 1.1 | -3.1% | 11.4% | $192M | 0.776 |
-| 32 | STRT | STRATTEC SECURITY CORP | $229M | 4.6 | 17.0% | 16.1% | 2.5% | -4.1 | -4.2% | -21.7% | $3M | 0.775 |
-| 33 | UPBD | UPBOUND GROUP, INC. | $1.80B | 7.6 | 13.3% | 28.1% | 8.7% | -0.5 | 0.7% | 64.3% | $47M | 0.773 |
-| 34 | CRTO | Criteo S.A. | $1.30B | 5.2 | 16.0% | 18.3% | 0.6% | -1.2 | -6.4% | -5.2% | $65M | 0.773 |
-| 35 | BFAM | BRIGHT HORIZONS FAMILY SOLUTIONS I | $2.30B | 10.2 | 11.2% | 13.4% | 9.2% | 2.9 | -14.5% | -47.4% | $65M | 0.771 |
-| 36 | PEGA | PEGASYSTEMS INC | $4.65B | 17.0 | 10.6% | 55.4% | 16.6% | -0.7 | -3.9% | -53.2% | $45M | 0.767 |
-| 37 | VRRM | VERRA MOBILITY Corp | $252M | 5.1 | 54.2% | 15.7% | 14.6% | 4.1 | -4.8% | -92.3% | $7M | 0.767 |
-| 38 | GNTX | GENTEX CORP | $4.23B | 8.4 | 10.8% | 16.5% | 9.6% | -0.5 | -4.0% | -15.0% | $57M | 0.767 |
-| 39 | LOPE | Grand Canyon Education, Inc. | $2.93B | 10.4 | 8.2% | 42.1% | 7.1% | -0.6 | -7.2% | -32.5% | $35M | 0.767 |
-| 40 | PAYO | Payoneer Global Inc. | $2.44B | 16.8 | 8.5% | 32.1% | 7.7% | -2.8 | -6.0% | 29.0% | $25M | 0.765 |
+| 1 | LRN | Stride, Inc. | $3.37B | 8.4 | 12.8% | 22.0% | 17.9% | -0.9 | -4.7% | 21.2% | $64M | 0.881 |
+| 2 | TOYO | TOYO Co., Ltd | $146M | 1.5 | 28.3% | 89.0% | 141.5% | -1.0 | -19.0% | -43.6% | $2M | 0.877 |
+| 3 | MDXG | MIMEDX GROUP, INC. | $487M | 5.7 | 15.2% | 52.6% | 20.0% | -1.9 | -1.5% | -55.5% | $6M | 0.855 |
+| 4 | BRBR | BELLRING BRANDS, INC. | $2.00B | 8.6 | 12.8% | 45.7% | 16.1% | 3.0 | -7.7% | -48.0% | $59M | 0.853 |
+| 5 | YELP | YELP INC | $975M | 5.3 | 33.2% | 22.4% | 3.7% | 0.0 | -14.0% | -37.5% | $20M | 0.837 |
+| 6 | SFM | Sprouts Farmers Market, Inc. | $4.60B | 6.4 | 10.2% | 42.5% | 14.1% | -0.3 | -4.6% | -33.1% | $103M | 0.836 |
+| 7 | ESEA | EUROSEAS LTD. | $448M | 3.2 | 31.5% | 21.5% | 7.0% | 0.2 | 0.1% | 14.7% | $1M | 0.834 |
+| 8 | ZD | ZIFF DAVIS, INC. | $1.65B | 4.2 | 17.4% | 10.7% | 3.5% | -4.8 | -16.4% | 43.3% | $26M | 0.833 |
+| 9 | PRDO | PERDOCEO EDUCATION Corp | $1.74B | 8.1 | 12.9% | 17.8% | 24.2% | -0.8 | -3.7% | -4.0% | $16M | 0.832 |
+| 10 | CRMD | CorMedix Inc. | $473M | 1.4 | 36.5% | 58.1% | 617.0% | -1.7 | 4.4% | -53.3% | $8M | 0.818 |
+| 11 | GPOR | GULFPORT ENERGY CORP | $2.60B | 5.9 | 30.9% | 17.3% | 48.5% | 1.5 | 0.7% | -23.9% | $41M | 0.813 |
+| 12 | DAC | Danaos Corp | $2.77B | 5.2 | 23.3% | 10.9% | 2.8% | -0.3 | -3.8% | 51.9% | $17M | 0.802 |
+| 13 | DXC | DXC Technology Co | $2.34B | 3.5 | 44.3% | 18.7% | -1.8% | 1.1 | -10.7% | -0.9% | $37M | 0.801 |
+| 14 | PRGS | PROGRESS SOFTWARE CORP /MA | $1.23B | 15.8 | 18.6% | 7.1% | 29.8% | 7.8 | -4.9% | 0.1% | $27M | 0.801 |
+| 15 | SIG | SIGNET JEWELERS LTD | $3.85B | 8.5 | 13.6% | 23.7% | 1.6% | -1.3 | -4.4% | 21.2% | $122M | 0.798 |
+| 16 | UPWK | UPWORK, INC | $876M | 5.9 | 27.7% | 20.6% | 2.4% | -0.9 | -5.8% | -59.9% | $23M | 0.798 |
+| 17 | CCSI | Consensus Cloud Solutions, Inc. | $646M | 7.3 | 16.4% | 24.2% | -0.2% | 3.0 | -3.4% | 80.6% | $7M | 0.797 |
+| 18 | JILL | J.Jill, Inc. | $179M | 3.4 | 14.1% | 29.8% | -2.3% | -0.1 | -2.2% | 38.3% | $5M | 0.795 |
+| 19 | KTB | Kontoor Brands, Inc. | $3.91B | 14.8 | 11.1% | 15.8% | 20.9% | 3.2 | -1.7% | 35.4% | $63M | 0.795 |
+| 20 | GPI | GROUP 1 AUTOMOTIVE INC | $3.13B | 8.2 | 13.5% | 9.9% | 13.2% | 3.9 | -7.9% | -35.6% | $45M | 0.790 |
+| 21 | NUTX | Nutex Health Inc. | $1.05B | 3.2 | 23.4% | 98.9% | 82.4% | -0.6 | 15.1% | -1.3% | $18M | 0.788 |
+| 22 | CVSA | Covista Inc. | $3.88B | 12.1 | 7.4% | 15.9% | 12.9% | 0.7 | -5.3% | 9.3% | $31M | 0.788 |
+| 23 | KFY | KORN FERRY | $3.50B | 8.3 | 9.3% | 18.6% | 6.4% | -1.1 | -2.0% | 15.7% | $49M | 0.781 |
+| 24 | LPG | DORIAN LPG LTD. | $2.12B | 10.1 | 9.9% | 13.4% | 36.3% | 0.0 | 0.3% | 108.7% | $28M | 0.779 |
+| 25 | SBH | Sally Beauty Holdings, Inc. | $1.54B | 6.7 | 11.2% | 17.1% | -0.4% | 2.0 | -5.4% | 18.5% | $23M | 0.779 |
+| 26 | SON | SONOCO PRODUCTS CO | $4.47B | 7.7 | 7.7% | 11.7% | 41.7% | 3.3 | 0.2% | 17.5% | $45M | 0.779 |
+| 27 | COLL | COLLEGIUM PHARMACEUTICAL, INC | $851M | 5.3 | 38.5% | 33.7% | 23.6% | 0.6 | 3.3% | -49.6% | $22M | 0.777 |
+| 28 | GSL | Global Ship Lease, Inc. | $1.52B | 4.1 | 34.2% | 16.6% | 7.8% | 0.6 | 1.3% | 23.9% | $8M | 0.776 |
+| 29 | NVGS | Navigator Holdings Ltd. | $1.32B | 6.6 | 8.9% | 12.9% | 3.6% | -1.4 | -6.0% | 16.7% | $8M | 0.776 |
+| 30 | M | Macy's, Inc. | $4.70B | 5.7 | 22.5% | 13.4% | -1.7% | 1.1 | -3.1% | 11.1% | $196M | 0.775 |
+| 31 | STRT | STRATTEC SECURITY CORP | $230M | 4.6 | 16.9% | 16.1% | 2.5% | -4.1 | -4.2% | -21.8% | $3M | 0.773 |
+| 32 | CRTO | Criteo S.A. | $1.30B | 5.2 | 16.0% | 18.3% | 0.6% | -1.2 | -6.4% | -4.8% | $66M | 0.773 |
+| 33 | UPBD | UPBOUND GROUP, INC. | $1.81B | 7.7 | 13.2% | 28.1% | 8.7% | -0.5 | 0.7% | 66.0% | $47M | 0.771 |
+| 34 | BFAM | BRIGHT HORIZONS FAMILY SOLUTIONS I | $2.32B | 10.3 | 11.1% | 13.4% | 9.2% | 2.9 | -14.5% | -47.5% | $65M | 0.769 |
+| 35 | LOPE | Grand Canyon Education, Inc. | $2.91B | 10.3 | 8.2% | 42.1% | 7.1% | -0.6 | -7.2% | -31.9% | $35M | 0.767 |
+| 36 | GNTX | GENTEX CORP | $4.23B | 8.4 | 10.8% | 16.5% | 9.6% | -0.5 | -4.0% | -14.1% | $58M | 0.767 |
+| 37 | VRRM | VERRA MOBILITY Corp | $255M | 5.2 | 53.6% | 15.7% | 14.6% | 4.1 | -4.8% | -92.1% | $7M | 0.766 |
+| 38 | PAYO | Payoneer Global Inc. | $2.45B | 16.8 | 8.4% | 32.1% | 7.7% | -2.8 | -6.0% | 27.0% | $26M | 0.765 |
+| 39 | PEGA | PEGASYSTEMS INC | $4.69B | 17.1 | 10.5% | 55.4% | 16.6% | -0.7 | -3.9% | -51.1% | $46M | 0.764 |
+| 40 | ABG | ASBURY AUTOMOTIVE GROUP INC | $3.73B | 7.8 | 20.8% | 9.8% | 4.7% | 3.5 | -8.7% | -15.6% | $44M | 0.764 |
 
 ## Why each name screens
 
-1. **LRN** -- Stride, Inc. (Services-Educational Services). top-quartile FCF yield 12.6%; cheap at 8.6x EV/EBIT; high ROIC 22.0%; revenue +17.9%; buying back stock -4.7%; net cash; 12-1 momentum 18.8%
-2. **TOYO** -- TOYO Co., Ltd (Semiconductors & Related Devices). top-quartile FCF yield 28.2%; cheap at 1.5x EV/EBIT; high ROIC 89.0%; revenue +141.5%; buying back stock -19.0%; debt data missing (net cash unverified); WARNING 6m return below -40%
-3. **BBWI** -- Bath & Body Works, Inc. (Retail-Retail Stores, NEC). top-quartile FCF yield 31.7%; cheap at 4.7x EV/EBIT; high ROIC 58.7%; buying back stock -4.7%; 12-1 momentum 5.6%
-4. **MDXG** -- MIMEDX GROUP, INC. (Surgical & Medical Instruments & Apparatus). top-quartile FCF yield 15.1%; cheap at 5.8x EV/EBIT; high ROIC 52.6%; revenue +20.0%; net cash
-5. **BRBR** -- BELLRING BRANDS, INC. (Food and Kindred Products). top-quartile FCF yield 12.4%; cheap at 8.8x EV/EBIT; high ROIC 45.7%; revenue +16.1%; buying back stock -7.7%
-6. **NUTX** -- Nutex Health Inc. (Services-Hospitals). top-quartile FCF yield 23.1%; cheap at 3.2x EV/EBIT; high ROIC 98.9%; revenue +82.4% BUT share count +15.1% yoy — growth may be acquisition/issuance-driven, not organic; net cash; 12-1 momentum 0.5%; EARNINGS QUALITY: revenue growth above 50% alongside share count growth above 15% (bought, not organic) — one-off items likely
-7. **SFM** -- Sprouts Farmers Market, Inc. (Retail-Grocery Stores). cheap at 6.4x EV/EBIT; high ROIC 42.5%; buying back stock -4.6%; net cash
-8. **YELP** -- YELP INC (Services-Personal Services). top-quartile FCF yield 32.7%; cheap at 5.4x EV/EBIT; high ROIC 22.4%; buying back stock -14.0%
-9. **ESEA** -- EUROSEAS LTD. (Deep Sea Foreign Transportation of  Freight). top-quartile FCF yield 31.7%; cheap at 3.2x EV/EBIT; high ROIC 21.5%; 12-1 momentum 15.5%
-10. **PRDO** -- PERDOCEO EDUCATION Corp (Services-Educational Services). top-quartile FCF yield 13.0%; cheap at 8.0x EV/EBIT; high ROIC 17.8%; revenue +24.2%; buying back stock -3.7%; debt data missing (net cash unverified)
-11. **ZD** -- ZIFF DAVIS, INC. (Telegraph & Other Message Communications). top-quartile FCF yield 17.2%; cheap at 4.3x EV/EBIT; buying back stock -16.4%; net cash; 12-1 momentum 45.6%
-12. **CRMD** -- CorMedix Inc. (Pharmaceutical Preparations). top-quartile FCF yield 37.2%; cheap at 1.4x EV/EBIT; high ROIC 58.1%; revenue +617.0%; debt data missing (net cash unverified)
-13. **GPOR** -- GULFPORT ENERGY CORP (Crude Petroleum & Natural Gas). top-quartile FCF yield 30.0%; cheap at 6.0x EV/EBIT; high ROIC 17.3%; revenue +48.5%
-14. **DAC** -- Danaos Corp (Deep Sea Foreign Transportation of  Freight). top-quartile FCF yield 23.4%; cheap at 5.2x EV/EBIT; buying back stock -3.8%; net cash; 12-1 momentum 55.4%
-15. **DXC** -- DXC Technology Co (Services-Computer Processing & Data Preparation). top-quartile FCF yield 45.2%; cheap at 3.4x EV/EBIT; high ROIC 18.7%; buying back stock -10.7%
-16. **SIG** -- SIGNET JEWELERS LTD (Retail-Jewelry Stores). top-quartile FCF yield 13.8%; cheap at 8.3x EV/EBIT; high ROIC 23.7%; buying back stock -4.4%; debt data missing (net cash unverified); 12-1 momentum 23.5%
-17. **UPWK** -- UPWORK, INC (Services-Computer Processing & Data Preparation). top-quartile FCF yield 27.5%; cheap at 5.9x EV/EBIT; high ROIC 20.6%; buying back stock -5.8%; net cash
-18. **KTB** -- Kontoor Brands, Inc. (Men's & Boys' Furnishgs, Work Clothg, & Allied Garments). top-quartile FCF yield 11.3%; high ROIC 15.8%; revenue +20.9%; 12-1 momentum 35.7%
-19. **CCSI** -- Consensus Cloud Solutions, Inc. (Services-Prepackaged Software). top-quartile FCF yield 16.2%; cheap at 7.3x EV/EBIT; high ROIC 24.2%; buying back stock -3.4%; 12-1 momentum 79.6%
-20. **JILL** -- J.Jill, Inc. (Women's, Misses':  and Juniors Outerwear). top-quartile FCF yield 14.5%; cheap at 3.3x EV/EBIT; high ROIC 29.8%; buying back stock -2.2%; net cash; 12-1 momentum 45.8%
-21. **GPI** -- GROUP 1 AUTOMOTIVE INC (Retail-Auto Dealers & Gasoline Stations). top-quartile FCF yield 13.6%; cheap at 8.2x EV/EBIT; buying back stock -7.9%
-22. **RIGL** -- RIGEL PHARMACEUTICALS INC (Pharmaceutical Preparations). cheap at 5.6x EV/EBIT; high ROIC 24.2%; revenue +64.1%; net cash; 12-1 momentum 1.8%; EARNINGS QUALITY: net income exceeds revenue — one-off items likely
-23. **CVSA** -- Covista Inc. (Services-Educational Services). high ROIC 15.9%; buying back stock -5.3%; 12-1 momentum 9.2%
-24. **KFY** -- KORN FERRY (Services-Employment Agencies). cheap at 8.3x EV/EBIT; high ROIC 18.6%; buying back stock -2.0%; net cash; 12-1 momentum 14.8%
-25. **SON** -- SONOCO PRODUCTS CO (Paperboard Containers & Boxes). cheap at 7.6x EV/EBIT; revenue +41.7%; 12-1 momentum 14.8%
-26. **COLL** -- COLLEGIUM PHARMACEUTICAL, INC (Pharmaceutical Preparations). top-quartile FCF yield 38.2%; cheap at 5.4x EV/EBIT; high ROIC 33.7%; revenue +23.6%
-27. **LPG** -- DORIAN LPG LTD. (Deep Sea Foreign Transportation of  Freight). cheap at 10.2x EV/EBIT; revenue +36.3%; 12-1 momentum 110.1%
-28. **GSL** -- Global Ship Lease, Inc. (Deep Sea Foreign Transportation of  Freight). top-quartile FCF yield 34.5%; cheap at 4.1x EV/EBIT; high ROIC 16.6%; 12-1 momentum 24.1%
-29. **NVGS** -- Navigator Holdings Ltd. (Deep Sea Foreign Transportation of  Freight). cheap at 6.5x EV/EBIT; buying back stock -6.0%; debt data missing (net cash unverified); 12-1 momentum 17.5%
-30. **SBH** -- Sally Beauty Holdings, Inc. (Retail-Retail Stores, NEC). cheap at 6.8x EV/EBIT; high ROIC 17.1%; buying back stock -5.4%; 12-1 momentum 20.6%
-31. **M** -- Macy's, Inc. (Retail-Department Stores). top-quartile FCF yield 22.3%; cheap at 5.7x EV/EBIT; buying back stock -3.1%; 12-1 momentum 11.4%
-32. **STRT** -- STRATTEC SECURITY CORP (Motor Vehicle Parts & Accessories). top-quartile FCF yield 17.0%; cheap at 4.6x EV/EBIT; high ROIC 16.1%; buying back stock -4.2%; net cash
-33. **UPBD** -- UPBOUND GROUP, INC. (Services-Equipment Rental & Leasing, NEC). top-quartile FCF yield 13.3%; cheap at 7.6x EV/EBIT; high ROIC 28.1%; debt data missing (net cash unverified); 12-1 momentum 64.3%
-34. **CRTO** -- Criteo S.A. (Services-Advertising Agencies). top-quartile FCF yield 16.0%; cheap at 5.2x EV/EBIT; high ROIC 18.3%; buying back stock -6.4%; debt data missing (net cash unverified)
-35. **BFAM** -- BRIGHT HORIZONS FAMILY SOLUTIONS INC. (Services-Child Day Care Services). top-quartile FCF yield 11.2%; cheap at 10.2x EV/EBIT; buying back stock -14.5%
-36. **PEGA** -- PEGASYSTEMS INC (Services-Computer Processing & Data Preparation). high ROIC 55.4%; revenue +16.6%; buying back stock -3.9%; debt data missing (net cash unverified)
-37. **VRRM** -- VERRA MOBILITY Corp (Transportation Services). top-quartile FCF yield 54.2%; cheap at 5.1x EV/EBIT; high ROIC 15.7%; revenue +14.6%; buying back stock -4.8%; EARNINGS QUALITY: net income exceeds revenue — one-off items likely; WARNING 6m return below -40%
-38. **GNTX** -- GENTEX CORP (Motor Vehicle Parts & Accessories). cheap at 8.4x EV/EBIT; high ROIC 16.5%; buying back stock -4.0%; debt data missing (net cash unverified)
-39. **LOPE** -- Grand Canyon Education, Inc. (Services-Educational Services). cheap at 10.4x EV/EBIT; high ROIC 42.1%; buying back stock -7.2%; debt data missing (net cash unverified)
-40. **PAYO** -- Payoneer Global Inc. (Services-Business Services, NEC). high ROIC 32.1%; buying back stock -6.0%; debt data missing (net cash unverified); 12-1 momentum 29.0%
+1. **LRN** -- Stride, Inc. (Services-Educational Services). top-quartile FCF yield 12.8%; cheap at 8.4x EV/EBIT; high ROIC 22.0%; revenue +17.9%; buying back stock -4.7%; net cash; 12-1 momentum 21.2%
+2. **TOYO** -- TOYO Co., Ltd (Semiconductors & Related Devices). top-quartile FCF yield 28.3%; cheap at 1.5x EV/EBIT; high ROIC 89.0%; revenue +141.5%; buying back stock -19.0%; debt data missing (net cash unverified); WARNING 6m return below -40%
+3. **MDXG** -- MIMEDX GROUP, INC. (Surgical & Medical Instruments & Apparatus). top-quartile FCF yield 15.2%; cheap at 5.7x EV/EBIT; high ROIC 52.6%; revenue +20.0%; net cash
+4. **BRBR** -- BELLRING BRANDS, INC. (Food and Kindred Products). top-quartile FCF yield 12.8%; cheap at 8.6x EV/EBIT; high ROIC 45.7%; revenue +16.1%; buying back stock -7.7%
+5. **YELP** -- YELP INC (Services-Personal Services). top-quartile FCF yield 33.2%; cheap at 5.3x EV/EBIT; high ROIC 22.4%; buying back stock -14.0%
+6. **SFM** -- Sprouts Farmers Market, Inc. (Retail-Grocery Stores). cheap at 6.4x EV/EBIT; high ROIC 42.5%; buying back stock -4.6%; net cash
+7. **ESEA** -- EUROSEAS LTD. (Deep Sea Foreign Transportation of  Freight). top-quartile FCF yield 31.5%; cheap at 3.2x EV/EBIT; high ROIC 21.5%; 12-1 momentum 14.7%
+8. **ZD** -- ZIFF DAVIS, INC. (Telegraph & Other Message Communications). top-quartile FCF yield 17.4%; cheap at 4.2x EV/EBIT; buying back stock -16.4%; net cash; 12-1 momentum 43.3%
+9. **PRDO** -- PERDOCEO EDUCATION Corp (Services-Educational Services). top-quartile FCF yield 12.9%; cheap at 8.1x EV/EBIT; high ROIC 17.8%; revenue +24.2%; buying back stock -3.7%; debt data missing (net cash unverified)
+10. **CRMD** -- CorMedix Inc. (Pharmaceutical Preparations). top-quartile FCF yield 36.5%; cheap at 1.4x EV/EBIT; high ROIC 58.1%; revenue +617.0%; debt data missing (net cash unverified)
+11. **GPOR** -- GULFPORT ENERGY CORP (Crude Petroleum & Natural Gas). top-quartile FCF yield 30.9%; cheap at 5.9x EV/EBIT; high ROIC 17.3%; revenue +48.5%
+12. **DAC** -- Danaos Corp (Deep Sea Foreign Transportation of  Freight). top-quartile FCF yield 23.3%; cheap at 5.2x EV/EBIT; buying back stock -3.8%; net cash; 12-1 momentum 51.9%
+13. **DXC** -- DXC Technology Co (Services-Computer Processing & Data Preparation). top-quartile FCF yield 44.3%; cheap at 3.5x EV/EBIT; high ROIC 18.7%; buying back stock -10.7%
+14. **PRGS** -- PROGRESS SOFTWARE CORP /MA (Services-Prepackaged Software). top-quartile FCF yield 18.6%; revenue +29.8%; buying back stock -4.9%; 12-1 momentum 0.1%
+15. **SIG** -- SIGNET JEWELERS LTD (Retail-Jewelry Stores). top-quartile FCF yield 13.6%; cheap at 8.5x EV/EBIT; high ROIC 23.7%; buying back stock -4.4%; debt data missing (net cash unverified); 12-1 momentum 21.2%
+16. **UPWK** -- UPWORK, INC (Services-Computer Processing & Data Preparation). top-quartile FCF yield 27.7%; cheap at 5.9x EV/EBIT; high ROIC 20.6%; buying back stock -5.8%; net cash
+17. **CCSI** -- Consensus Cloud Solutions, Inc. (Services-Prepackaged Software). top-quartile FCF yield 16.4%; cheap at 7.3x EV/EBIT; high ROIC 24.2%; buying back stock -3.4%; 12-1 momentum 80.6%
+18. **JILL** -- J.Jill, Inc. (Women's, Misses':  and Juniors Outerwear). top-quartile FCF yield 14.1%; cheap at 3.4x EV/EBIT; high ROIC 29.8%; buying back stock -2.2%; net cash; 12-1 momentum 38.3%
+19. **KTB** -- Kontoor Brands, Inc. (Men's & Boys' Furnishgs, Work Clothg, & Allied Garments). top-quartile FCF yield 11.1%; high ROIC 15.8%; revenue +20.9%; 12-1 momentum 35.4%
+20. **GPI** -- GROUP 1 AUTOMOTIVE INC (Retail-Auto Dealers & Gasoline Stations). top-quartile FCF yield 13.5%; cheap at 8.2x EV/EBIT; buying back stock -7.9%
+21. **NUTX** -- Nutex Health Inc. (Services-Hospitals). top-quartile FCF yield 23.4%; cheap at 3.2x EV/EBIT; high ROIC 98.9%; revenue +82.4% BUT share count +15.1% yoy — growth may be acquisition/issuance-driven, not organic; net cash; EARNINGS QUALITY: revenue growth above 50% alongside share count growth above 15% (bought, not organic) — one-off items likely
+22. **CVSA** -- Covista Inc. (Services-Educational Services). high ROIC 15.9%; buying back stock -5.3%; 12-1 momentum 9.3%
+23. **KFY** -- KORN FERRY (Services-Employment Agencies). cheap at 8.3x EV/EBIT; high ROIC 18.6%; buying back stock -2.0%; net cash; 12-1 momentum 15.7%
+24. **LPG** -- DORIAN LPG LTD. (Deep Sea Foreign Transportation of  Freight). cheap at 10.1x EV/EBIT; revenue +36.3%; 12-1 momentum 108.7%
+25. **SBH** -- Sally Beauty Holdings, Inc. (Retail-Retail Stores, NEC). top-quartile FCF yield 11.2%; cheap at 6.7x EV/EBIT; high ROIC 17.1%; buying back stock -5.4%; 12-1 momentum 18.5%
+26. **SON** -- SONOCO PRODUCTS CO (Paperboard Containers & Boxes). cheap at 7.7x EV/EBIT; revenue +41.7%; 12-1 momentum 17.5%
+27. **COLL** -- COLLEGIUM PHARMACEUTICAL, INC (Pharmaceutical Preparations). top-quartile FCF yield 38.5%; cheap at 5.3x EV/EBIT; high ROIC 33.7%; revenue +23.6%
+28. **GSL** -- Global Ship Lease, Inc. (Deep Sea Foreign Transportation of  Freight). top-quartile FCF yield 34.2%; cheap at 4.1x EV/EBIT; high ROIC 16.6%; 12-1 momentum 23.9%
+29. **NVGS** -- Navigator Holdings Ltd. (Deep Sea Foreign Transportation of  Freight). cheap at 6.6x EV/EBIT; buying back stock -6.0%; debt data missing (net cash unverified); 12-1 momentum 16.7%
+30. **M** -- Macy's, Inc. (Retail-Department Stores). top-quartile FCF yield 22.5%; cheap at 5.7x EV/EBIT; buying back stock -3.1%; 12-1 momentum 11.1%
+31. **STRT** -- STRATTEC SECURITY CORP (Motor Vehicle Parts & Accessories). top-quartile FCF yield 16.9%; cheap at 4.6x EV/EBIT; high ROIC 16.1%; buying back stock -4.2%; net cash
+32. **CRTO** -- Criteo S.A. (Services-Advertising Agencies). top-quartile FCF yield 16.0%; cheap at 5.2x EV/EBIT; high ROIC 18.3%; buying back stock -6.4%; debt data missing (net cash unverified)
+33. **UPBD** -- UPBOUND GROUP, INC. (Services-Equipment Rental & Leasing, NEC). top-quartile FCF yield 13.2%; cheap at 7.7x EV/EBIT; high ROIC 28.1%; debt data missing (net cash unverified); 12-1 momentum 66.0%
+34. **BFAM** -- BRIGHT HORIZONS FAMILY SOLUTIONS INC. (Services-Child Day Care Services). top-quartile FCF yield 11.1%; cheap at 10.3x EV/EBIT; buying back stock -14.5%
+35. **LOPE** -- Grand Canyon Education, Inc. (Services-Educational Services). cheap at 10.3x EV/EBIT; high ROIC 42.1%; buying back stock -7.2%; debt data missing (net cash unverified)
+36. **GNTX** -- GENTEX CORP (Motor Vehicle Parts & Accessories). cheap at 8.4x EV/EBIT; high ROIC 16.5%; buying back stock -4.0%; debt data missing (net cash unverified)
+37. **VRRM** -- VERRA MOBILITY Corp (Transportation Services). top-quartile FCF yield 53.6%; cheap at 5.2x EV/EBIT; high ROIC 15.7%; buying back stock -4.8%; EARNINGS QUALITY: net income exceeds revenue — one-off items likely; WARNING 6m return below -40%
+38. **PAYO** -- Payoneer Global Inc. (Services-Business Services, NEC). high ROIC 32.1%; buying back stock -6.0%; debt data missing (net cash unverified); 12-1 momentum 27.0%
+39. **PEGA** -- PEGASYSTEMS INC (Services-Computer Processing & Data Preparation). high ROIC 55.4%; revenue +16.6%; buying back stock -3.9%; debt data missing (net cash unverified)
+40. **ABG** -- ASBURY AUTOMOTIVE GROUP INC (Retail-Auto Dealers & Gasoline Stations). top-quartile FCF yield 20.8%; cheap at 7.8x EV/EBIT; buying back stock -8.7%
 
 ## Data notes
 
@@ -144,6 +144,6 @@ mktcap    = last close x dei:EntityCommonStockSharesOutstanding
 - Market cap uses the dei cover-page share count, which for dual-class companies sometimes covers only one class and then understates the true market cap.
 - Only USD-denominated frames are requested, so foreign-currency filers drop out automatically.
 - Sector exclusions use the SIC code from the SEC submissions endpoint, fetched only for companies that already passed the market-cap and liquidity filters.
-- No sector-neutrality is applied: the composite is a pure cross-sectional rank, so whichever industry is cheapest on EV/EBIT at the moment can dominate the list (currently: Deep Sea Foreign Transportation of  Freight x5, Services-Educational Services x4, Pharmaceutical Preparations x3).
+- No sector-neutrality is applied: the composite is a pure cross-sectional rank, so whichever industry is cheapest on EV/EBIT at the moment can dominate the list (currently: Deep Sea Foreign Transportation of  Freight x5, Services-Educational Services x4, Services-Computer Processing & Data Preparation x3).
 - One row per CIK: where a CIK maps to several tickers, the class without a `-` suffix (else SEC's file order, which is roughly cap-descending) is kept. Warrants, units, rights and preferreds are dropped by ticker suffix.
 
