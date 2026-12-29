@@ -1,4 +1,4 @@
-# Research-verdict long/short — updated 2026-12-28
+# Research-verdict long/short — updated 2026-12-29
 
 **Portfolio rules.** Every IDEA enters the LONG book at the first close on or after its publication date; every PASS enters the SHORT book the same way. Within each book names are weighted 1/N, where N is the number of open positions in that book recomputed daily, capped at 20% per name; when N is below 5 the cap binds and the book is deliberately left partly in cash rather than levered up, so a two-name book runs 40% gross. A position stays open for 12 months or until a later note changes the verdict on that ticker (detected as a newer COVERAGE.md row for the same ticker), whichever comes first. The net exposure of the traded book (long weight minus short weight) is offset with IWM so the combined book is dollar-neutral; the raw long-minus-short spread is also reported unhedged. WATCH names are excluded from the traded book and carried as a separate long-only basket, for information only. Returns are price-only on adjusted closes with no costs deducted; an estimate at 10 bps per unit of turnover is printed separately. Cash earns 0%.
 
@@ -8,16 +8,16 @@
 | Book | Since-inception return | Ann. vol | Sharpe |
 |---|---|---|---|
 | Long book (IDEA) | -17.54% | 22.4% | -2.63 |
-| Short book (PASS) | -13.51% | 19.1% | -2.33 |
-| Spread (long − short, unhedged) | -4.77% | 14.8% | -0.98 |
-| Hedged book (dollar-neutral vs IWM) | -6.13% | 14.7% | -1.30 |
+| Short book (PASS) | -13.48% | 19.1% | -2.32 |
+| Spread (long − short, unhedged) | -4.80% | 14.8% | -0.99 |
+| Hedged book (dollar-neutral vs IWM) | -6.16% | 14.7% | -1.30 |
 | WATCH basket (excluded, long-only) | -7.71% | 20.0% | -1.18 |
 | IWM | -9.13% | 20.3% | -1.40 |
 | SPY | -3.55% | 20.3% | -0.47 |
 
 Hit rate: longs beating IWM since entry 20% (1/5) · PASS names underperforming IWM since entry 59% (20/34).
 
-*Over 79 trading days the hedged verdict book returned -6.13% (Sharpe -1.30); longs beat IWM 20% of the time and shorts underperformed IWM 59% of the time.*
+*Over 79 trading days the hedged verdict book returned -6.16% (Sharpe -1.30); longs beat IWM 20% of the time and shorts underperformed IWM 59% of the time.*
 
 <!--/LS_SUMMARY-->
 
@@ -35,7 +35,7 @@ Estimated trading cost, not deducted above: 9.44 units of cumulative turnover ac
 | ATNI | PASS | 2026-09-16 | 2026-09-16 | 29.45 | 29.07 | -1.30% | -5.50% | +4.21% | open |
 | BCAL | PASS | 2026-09-12 | 2026-09-14 | 21.78 | 19.99 | -8.20% | -6.57% | -1.63% | open |
 | BW | PASS | 2026-09-05 | 2026-09-08 | 7.74 | 4.59 | -40.70% | -8.71% | -31.98% | open |
-| CSR | PASS | 2026-09-11 | 2026-09-11 | 57.48 | 60.34 | +4.97% | -6.89% | +11.86% | open |
+| CSR | PASS | 2026-09-11 | 2026-09-11 | 56.76 | 60.34 | +6.31% | -6.89% | +13.20% | open |
 | DEC | PASS | 2026-09-09 | 2026-09-09 | 14.75 | 12.67 | -14.10% | -7.45% | -6.65% | open |
 | EGY | PASS | 2026-09-06 | 2026-09-08 | 6.00 | 4.64 | -22.70% | -8.71% | -13.98% | open |
 | EIG | PASS | 2026-09-15 | 2026-09-15 | 49.55 | 39.82 | -19.64% | -5.91% | -13.73% | open |
@@ -54,7 +54,7 @@ Estimated trading cost, not deducted above: 9.44 units of cumulative turnover ac
 | NEWT | PASS | 2026-09-09 | 2026-09-09 | 11.70 | 9.30 | -20.53% | -7.45% | -13.08% | open |
 | NGVC | PASS | 2026-09-09 | 2026-09-09 | 27.22 | 28.71 | +5.47% | -7.45% | +12.92% | open |
 | PBYI | PASS | 2026-09-10 | 2026-09-10 | 9.17 | 7.45 | -18.76% | -6.50% | -12.26% | open |
-| PROP | PASS | 2026-09-12 | 2026-09-14 | 0.42 | 0.18 | -56.41% | -6.57% | -49.84% | open |
+| PROP | PASS | 2026-09-12 | 2026-09-14 | 0.42 | 0.18 | -56.50% | -6.57% | -49.93% | open |
 | SCL | PASS | 2026-09-06 | 2026-09-08 | 61.84 | 61.13 | -1.15% | -8.71% | +7.56% | open |
 | SMTI | PASS | 2026-09-16 | 2026-09-16 | 35.10 | 34.54 | -1.60% | -5.50% | +3.91% | open |
 | SPOK | PASS | 2026-09-10 | 2026-09-10 | 10.34 | 10.96 | +5.97% | -6.50% | +12.47% | open |
@@ -69,7 +69,7 @@ Estimated trading cost, not deducted above: 9.44 units of cumulative turnover ac
 | ACIC | WATCH | 2026-09-09 | 2026-09-09 | 9.29 | 9.85 | +6.03% | -7.45% | +13.48% | open |
 | ADMA | WATCH | 2026-09-16 | 2026-09-16 | 8.90 | 13.45 | +51.12% | -5.50% | +56.63% | open |
 | AII | WATCH | 2026-09-11 | 2026-09-11 | 25.93 | 29.35 | +13.19% | -6.89% | +20.08% | open |
-| AKBA | WATCH | 2026-09-07 | 2026-09-08 | 1.03 | 0.37 | -64.13% | -8.71% | -55.41% | open |
+| AKBA | WATCH | 2026-09-07 | 2026-09-08 | 1.03 | 0.37 | -64.08% | -8.71% | -55.36% | open |
 | APEI | WATCH | 2026-09-05 | 2026-09-08 | 45.36 | 47.23 | +4.12% | -8.71% | +12.84% | open |
 | ARRY | WATCH | 2026-09-06 | 2026-09-08 | 4.70 | 3.96 | -15.74% | -8.71% | -7.03% | open |
 | AZTA | WATCH | 2026-09-09 | 2026-09-09 | 30.15 | 50.07 | +66.07% | -7.45% | +73.52% | open |
@@ -124,7 +124,7 @@ Estimated trading cost, not deducted above: 9.44 units of cumulative turnover ac
 | FC | WATCH | 2026-09-05 | 2026-09-08 | 18.81 | 11.35 | -39.66% | -8.71% | -30.95% | open |
 | FISI | WATCH | 2026-09-12 | 2026-09-14 | 40.33 | 35.21 | -12.69% | -6.57% | -6.12% | open |
 | FLO | WATCH | 2026-09-05 | 2026-09-08 | 6.15 | 5.08 | -17.39% | -8.71% | -8.67% | open |
-| FLXS | WATCH | 2026-09-09 | 2026-09-09 | 82.89 | 57.02 | -31.21% | -7.45% | -23.76% | open |
+| FLXS | WATCH | 2026-09-09 | 2026-09-09 | 82.53 | 57.02 | -30.91% | -7.45% | -23.46% | open |
 | FNLC | WATCH | 2026-09-19 | 2026-09-21 | 34.41 | 31.58 | -8.23% | -6.05% | -2.18% | open |
 | FRST | WATCH | 2026-09-16 | 2026-09-16 | 15.67 | 12.90 | -17.69% | -5.50% | -12.19% | open |
 | FSBW | WATCH | 2026-09-19 | 2026-09-21 | 43.19 | 38.90 | -9.94% | -6.05% | -3.88% | open |
@@ -223,7 +223,7 @@ Estimated trading cost, not deducted above: 9.44 units of cumulative turnover ac
 | TRIP | WATCH | 2026-09-05 | 2026-09-08 | 9.09 | 7.44 | -18.15% | -8.71% | -9.44% | open |
 | TRS | WATCH | 2026-09-04 | 2026-09-04 | 39.44 | 38.40 | -2.64% | -9.13% | +6.49% | open |
 | TUYA | WATCH | 2026-09-19 | 2026-09-21 | 1.73 | 1.47 | -15.03% | -6.05% | -8.98% | open |
-| UFCS | WATCH | 2026-09-12 | 2026-09-14 | 55.20 | 47.65 | -13.69% | -6.57% | -7.12% | open |
+| UFCS | WATCH | 2026-09-12 | 2026-09-14 | 55.20 | 47.65 | -13.68% | -6.57% | -7.11% | open |
 | UFI | WATCH | 2026-09-06 | 2026-09-08 | 6.79 | 5.25 | -22.68% | -8.71% | -13.97% | open |
 | ULCC | WATCH | 2026-09-05 | 2026-09-08 | 5.73 | 8.10 | +41.36% | -8.71% | +50.07% | open |
 | UNTY | WATCH | 2026-09-16 | 2026-09-16 | 59.07 | 53.37 | -9.65% | -5.50% | -4.14% | open |
