@@ -1,15 +1,15 @@
 # Tender offers with odd-lot priority
 
-_Generated 2026-12-29 · EDGAR form indexes, last 45 days · 179 tender filings → 123 distinct offers, of which 9 are common-stock self-tenders · 9 carry odd-lot priority (4 in common stock)._
+_Generated 2026-12-30 · EDGAR form indexes, last 45 days · 179 tender filings → 123 distinct offers, of which 9 are common-stock self-tenders · 9 carry odd-lot priority (4 in common stock)._
 
 ## Live share tenders
 
 | Ticker | Company | Type | Offer price / range | Current | Premium lo/hi | 99-sh profit lo/hi | Expires | Days | Odd-lot | Flags | Filing |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| GTE | GRAN TIERRA ENERGY INC. | Dutch auction | $9.95–$10.95 | $9.95 | +0.0%/+10.1% | $0/$99 | 2027-01-19 | 21 | yes | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1273441/000119312526503422/0001193125-26-503422-index.htm) |
-| PRIF-PD | Priority Income Fund, Inc. | Fixed price | $2.97 | $24.74 | -88.0% | $-2,155 | 2027-01-29 | 31 | yes | price parse suspect — verify against the filing | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1554625/000155462526000040/0001554625-26-000040-index.htm) |
-| BARK | Bark, Inc. | Fixed price | $9.50 | $9.42 | +0.8% | $8 | 2027-02-18 | 51 | yes | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1819574/000114036126047914/0001140361-26-047914-index.htm) |
-| SEER | Seer, Inc. | Dutch auction | $2.05–$2.35 | $1.96 | +4.6%/+19.9% | $9/$39 | 2027-02-25 | 58 | yes | expiration extended by amendment | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1726445/000119312526480850/0001193125-26-480850-index.htm) |
+| GTE | GRAN TIERRA ENERGY INC. | Dutch auction | $9.95–$10.95 | $9.95 | +0.0%/+10.1% | $0/$99 | 2027-01-19 | 20 | yes | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1273441/000119312526503422/0001193125-26-503422-index.htm) |
+| PRIF-PD | Priority Income Fund, Inc. | Fixed price | $2.97 | $24.54 | -87.9% | $-2,135 | 2027-01-29 | 30 | yes | price parse suspect — verify against the filing | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1554625/000155462526000040/0001554625-26-000040-index.htm) |
+| BARK | Bark, Inc. | Fixed price | $9.50 | $9.42 | +0.8% | $8 | 2027-02-18 | 50 | yes | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1819574/000114036126047914/0001140361-26-047914-index.htm) |
+| SEER | Seer, Inc. | Dutch auction | $2.05–$2.35 | $1.96 | +4.6%/+19.9% | $9/$39 | 2027-02-25 | 57 | yes | expiration extended by amendment | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1726445/000119312526480850/0001193125-26-480850-index.htm) |
 
 ### Odd-lot language, quoted
 
@@ -79,10 +79,10 @@ Option/warrant exchanges, closed-end fund and BDC repurchases at net asset value
 | — | INFINITY CORE ALTERNATIVE FUND | fund/BDC repurchase (NAV) | $116.94 | 2026-12-24 | no | expired | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1588474/000110465926131621/0001104659-26-131621-index.htm) |
 | — | Neuberger Private Markets Access Fund  | fund/BDC repurchase (NAV) | not found | 2026-12-28 | no | expired; final amendment (results) | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1818105/000110465926132648/0001104659-26-132648-index.htm) |
 | WKSP | Worksport Ltd | option exchange | $0.3400 | 2026-12-28 | no | expired | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1096275/000143774926038308/0001437749-26-038308-index.htm) |
-| — | Audax Private Credit Fund, LLC | fund/BDC repurchase (NAV) | not found | 2026-12-29 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/2033362/000119312526483453/0001193125-26-483453-index.htm) |
-| EIIA | Eagle Point Institutional Income Fund | debt / preferred tender | not found | 2026-12-29 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1896036/000110465926132696/0001104659-26-132696-index.htm) |
-| — | Eagle Point Trinity Senior Secured Len | fund/BDC repurchase (NAV) | not found | 2026-12-29 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/2027033/000110465926132895/0001104659-26-132895-index.htm) |
-| — | Fidelity Private Credit Co LLC | fund/BDC repurchase (NAV) | not found | 2026-12-29 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/2112554/000119312526481430/0001193125-26-481430-index.htm) |
+| — | Audax Private Credit Fund, LLC | fund/BDC repurchase (NAV) | not found | 2026-12-29 | no | expired | [SC TO-I](https://www.sec.gov/Archives/edgar/data/2033362/000119312526483453/0001193125-26-483453-index.htm) |
+| EIIA | Eagle Point Institutional Income Fund | debt / preferred tender | not found | 2026-12-29 | no | expired | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1896036/000110465926132696/0001104659-26-132696-index.htm) |
+| — | Eagle Point Trinity Senior Secured Len | fund/BDC repurchase (NAV) | not found | 2026-12-29 | no | expired | [SC TO-I](https://www.sec.gov/Archives/edgar/data/2027033/000110465926132895/0001104659-26-132895-index.htm) |
+| — | Fidelity Private Credit Co LLC | fund/BDC repurchase (NAV) | not found | 2026-12-29 | no | expired | [SC TO-I](https://www.sec.gov/Archives/edgar/data/2112554/000119312526481430/0001193125-26-481430-index.htm) |
 | — | Ares Private Markets Fund | fund/BDC repurchase (NAV) | not found | 2026-12-30 | unclear | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1876006/000110465926133776/0001104659-26-133776-index.htm) |
 | — | KKR FS Income Trust | fund/BDC repurchase (NAV) | not found | 2026-12-30 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1930679/000110465926133094/0001104659-26-133094-index.htm) |
 | — | KKR FS Income Trust Select | fund/BDC repurchase (NAV) | not found | 2026-12-30 | no | — | [SC TO-I](https://www.sec.gov/Archives/edgar/data/1975736/000110465926133095/0001104659-26-133095-index.htm) |
