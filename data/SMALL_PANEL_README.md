@@ -1,13 +1,13 @@
 # Small-cap price panel — survivorship warning
 
-Built 2026-12-25 by `research/cache_small.py`.
+Built 2027-01-01 by `research/cache_small.py`.
 
 Files: `prices_small.csv` (adjusted closes, 4dp), `volume_small.csv` (share volume),
 `small_meta.csv` (ticker, first_date, last_date, n_rows, max_1d_move, n_steps).
 
-Panel: 755 tickers x 4271 trading days,
-2010-01-04 to 2026-12-24.
-Source universe: `research/deepvalue/universe_under2b.csv` (758 tickers);
+Panel: 753 tickers x 4275 trading days,
+2010-01-04 to 2026-12-31.
+Source universe: `research/deepvalue/universe_under2b.csv` (756 tickers);
 3 dropped for <250 rows of history, 0 returned no data.
 
 ## SURVIVORSHIP BIAS — read before using any backtest on this panel
@@ -42,13 +42,13 @@ this universe, so no calendar-day contamination — cf. QUEUE idea 38).
   adjustment drives heavy distributors negative (VATE is negative for its whole
   pre-2020 history) and emits runs of literal zeros before a listing begins (DEC,
   732 zero bars in 2021-23). A price <= 0 is not a price.
-- **34 isolated one-day bad prints across 17 tickers** — a bar more
+- **33 isolated one-day bad prints across 16 tickers** — a bar more
   than 60% from BOTH neighbours in the same direction (PROP 41 -> 2 -> 59 on
   2020-02-27; SPCB 144 -> 8 -> 144 on 2012-09-25).
 
 ## Data quality — FLAGGED, NOT repaired (you must decide)
 
-48 tickers contain a one-day move above +100% that **does not reverse** — a
+47 tickers contain a one-day move above +100% that **does not reverse** — a
 persistent level step. These are missing split adjustments, post-bankruptcy
 re-listings where the pre-event equity was cancelled, or genuine events. They are
 left in the panel because some are real, but an unfiltered momentum or reversal
@@ -66,7 +66,6 @@ px = px[[c for c in px.columns if meta.max_1d_move.get(c, 0) < 1.0]]
 Worst offenders (ticker: max 1-day move):
 
 - `AMPY` +16,079%
-- `SPWR` +4,220%
 - `ORBS` +3,009%
 - `DEC` +1,907%
 - `HIVE` +758%
@@ -80,3 +79,4 @@ Worst offenders (ticker: max 1-day move):
 - `PBYI` +295%
 - `GEVO` +262%
 - `BKKT` +234%
+- `GYRE` +234%
