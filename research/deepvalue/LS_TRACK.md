@@ -1,4 +1,4 @@
-# Research-verdict long/short — updated 2027-01-01
+# Research-verdict long/short — updated 2027-01-02
 
 **Portfolio rules.** Every IDEA enters the LONG book at the first close on or after its publication date; every PASS enters the SHORT book the same way. Within each book names are weighted 1/N, where N is the number of open positions in that book recomputed daily, capped at 20% per name; when N is below 5 the cap binds and the book is deliberately left partly in cash rather than levered up, so a two-name book runs 40% gross. A position stays open for 12 months or until a later note changes the verdict on that ticker (detected as a newer COVERAGE.md row for the same ticker), whichever comes first. The net exposure of the traded book (long weight minus short weight) is offset with IWM so the combined book is dollar-neutral; the raw long-minus-short spread is also reported unhedged. WATCH names are excluded from the traded book and carried as a separate long-only basket, for information only. Returns are price-only on adjusted closes with no costs deducted; an estimate at 10 bps per unit of turnover is printed separately. Cash earns 0%.
 
@@ -7,28 +7,28 @@
 
 | Book | Since-inception return | Ann. vol | Sharpe |
 |---|---|---|---|
-| Long book (IDEA) | -18.72% | 22.1% | -2.76 |
+| Long book (IDEA) | -18.53% | 22.1% | -2.73 |
 | Short book (PASS) | -15.47% | 19.5% | -2.54 |
-| Spread (long − short, unhedged) | -3.99% | 14.7% | -0.78 |
-| Hedged book (dollar-neutral vs IWM) | -5.37% | 14.6% | -1.09 |
+| Spread (long − short, unhedged) | -3.77% | 14.7% | -0.73 |
+| Hedged book (dollar-neutral vs IWM) | -5.15% | 14.6% | -1.04 |
 | WATCH basket (excluded, long-only) | -9.80% | 19.9% | -1.50 |
 | IWM | -11.60% | 20.1% | -1.78 |
 | SPY | -5.53% | 20.0% | -0.77 |
 
 Hit rate: longs beating IWM since entry 20% (1/5) · PASS names underperforming IWM since entry 59% (20/34).
 
-*Over 82 trading days the hedged verdict book returned -5.37% (Sharpe -1.09); longs beat IWM 20% of the time and shorts underperformed IWM 59% of the time.*
+*Over 82 trading days the hedged verdict book returned -5.15% (Sharpe -1.04); longs beat IWM 20% of the time and shorts underperformed IWM 59% of the time.*
 
 <!--/LS_SUMMARY-->
 
-Estimated trading cost, not deducted above: 9.56 units of cumulative turnover across 82 rebalance days at 10 bps = **0.96%** of capital.
+Estimated trading cost, not deducted above: 9.55 units of cumulative turnover across 82 rebalance days at 10 bps = **0.96%** of capital.
 
 ## Positions
 
 | Ticker | Verdict | Published | Entry date | Entry | Current | Return | IWM | vs IWM | Status |
 |---|---|---|---|---|---|---|---|---|---|
 | CCSI | IDEA | 2026-09-04 | 2026-09-04 | 35.36 | 35.83 | +1.33% | -11.60% | +12.93% | open |
-| NLCP | IDEA | 2026-09-16 | 2026-09-16 | 14.28 | 12.50 | -12.46% | -8.07% | -4.39% | open |
+| NLCP | IDEA | 2026-09-16 | 2026-09-16 | 14.28 | 12.65 | -11.41% | -8.07% | -3.34% | open |
 | NPB | IDEA | 2026-09-12 | 2026-09-14 | 16.95 | 13.54 | -20.10% | -9.11% | -10.99% | open |
 | STRA | IDEA | 2026-09-10 | 2026-09-10 | 80.13 | 50.27 | -37.27% | -9.05% | -28.22% | open |
 | STRT | IDEA | 2026-09-04 | 2026-09-04 | 75.84 | 55.88 | -26.32% | -11.60% | -14.72% | open |
